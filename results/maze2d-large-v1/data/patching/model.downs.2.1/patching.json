@@ -1,0 +1,503 @@
+{
+  "args": {
+    "prefix_chars": "-",
+    "conflict_handler": "error",
+    "prog": "patch.py",
+    "add_help": true,
+    "allow_abbrev": true,
+    "exit_on_error": true,
+    "dataset": "maze2d-large-v1",
+    "config": "config.maze2d",
+    "block": "model.downs.2.1",
+    "pairs": "<repo>/runs/maze2d-large-v1_full/pairs.json",
+    "min_failure_rate": 0.05,
+    "min_plans": 20,
+    "max_pairs": 8,
+    "n_conditions": 8,
+    "plans_per_condition": 20,
+    "seed_start": 40000,
+    "n_windows": 8,
+    "n_bootstrap": 1000,
+    "overlap_threshold": 0.05,
+    "out_path": "<repo>/runs/maze2d-large-v1_full/results/patching",
+    "batch_size": 1,
+    "device": "cuda",
+    "horizon": 384,
+    "n_diffusion_steps": 256,
+    "normalizer": "LimitsNormalizer",
+    "vis_freq": 10,
+    "logbase": "logs",
+    "prefix": "plans/release",
+    "exp_name": "plans/release_H384_T256_LimitsNormalizer_b1_condFalse",
+    "suffix": "0",
+    "conditional": false,
+    "diffusion_loadpath": "diffusion/H384_T256",
+    "diffusion_epoch": "latest",
+    "commit": "13b4d404bdbd9d0d74c08d5a51ee39f84e765830 maze2d",
+    "savepath": "logs/maze2d-large-v1/plans/release_H384_T256_LimitsNormalizer_b1_condFalse/0"
+  },
+  "windows": {
+    "early": [
+      255,
+      171
+    ],
+    "middle": [
+      170,
+      86
+    ],
+    "late": [
+      85,
+      0
+    ],
+    "all": [
+      255,
+      0
+    ],
+    "w1of8": [
+      255,
+      224
+    ],
+    "w2of8": [
+      223,
+      192
+    ],
+    "w3of8": [
+      191,
+      160
+    ],
+    "w4of8": [
+      159,
+      128
+    ],
+    "w5of8": [
+      127,
+      96
+    ],
+    "w6of8": [
+      95,
+      64
+    ],
+    "w7of8": [
+      63,
+      32
+    ],
+    "w8of8": [
+      31,
+      0
+    ],
+    "first1of8": [
+      255,
+      224
+    ],
+    "first2of8": [
+      255,
+      192
+    ],
+    "first3of8": [
+      255,
+      160
+    ],
+    "first4of8": [
+      255,
+      128
+    ],
+    "first5of8": [
+      255,
+      96
+    ],
+    "first6of8": [
+      255,
+      64
+    ],
+    "first7of8": [
+      255,
+      32
+    ]
+  },
+  "n_conditions": 64,
+  "n_skipped": 0,
+  "n_plans": 1280,
+  "base_failure_rate": 0.521875,
+  "per_window": {
+    "early": {
+      "swap": {
+        "fixed": 0.5119760479041916,
+        "broken": 0.46568627450980393,
+        "follows_donor": 0.65546875
+      },
+      "same": {
+        "fixed": 0.3008982035928144,
+        "broken": 0.2647058823529412,
+        "follows_donor": 0.61015625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.16693139405507662,
+        0.2554256746247764
+      ],
+      "broken_swap_minus_same_ci": [
+        0.13712090489821885,
+        0.26308333333333334
+      ]
+    },
+    "middle": {
+      "swap": {
+        "fixed": 0.46407185628742514,
+        "broken": 0.4477124183006536,
+        "follows_donor": 0.5890625
+      },
+      "same": {
+        "fixed": 0.22005988023952097,
+        "broken": 0.2565359477124183,
+        "follows_donor": 0.56484375
+      },
+      "fixed_swap_minus_same_ci": [
+        0.19507872361876596,
+        0.2919204217464352
+      ],
+      "broken_swap_minus_same_ci": [
+        0.13207259909943164,
+        0.2483341503267974
+      ]
+    },
+    "late": {
+      "swap": {
+        "fixed": 0.19311377245508982,
+        "broken": 0.8022875816993464,
+        "follows_donor": 0.6078125
+      },
+      "same": {
+        "fixed": 0.07035928143712575,
+        "broken": 0.6062091503267973,
+        "follows_donor": 0.5734375
+      },
+      "fixed_swap_minus_same_ci": [
+        0.08688305386124867,
+        0.15944113263785395
+      ],
+      "broken_swap_minus_same_ci": [
+        0.13400335008375208,
+        0.256697608899805
+      ]
+    },
+    "all": {
+      "swap": {
+        "fixed": 0.7035928143712575,
+        "broken": 0.7794117647058824,
+        "follows_donor": 0.96328125
+      },
+      "same": {
+        "fixed": 0.11826347305389222,
+        "broken": 0.2173202614379085,
+        "follows_donor": 0.9515625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.5308689646378782,
+        0.6361147088636108
+      ],
+      "broken_swap_minus_same_ci": [
+        0.5071215989797606,
+        0.6128642059178744
+      ]
+    },
+    "w1of8": {
+      "swap": {
+        "fixed": 0.1721556886227545,
+        "broken": 0.17320261437908496,
+        "follows_donor": 0.140625
+      },
+      "same": {
+        "fixed": 0.1631736526946108,
+        "broken": 0.15359477124183007,
+        "follows_donor": 0.125
+      },
+      "fixed_swap_minus_same_ci": [
+        -0.015992540012022393,
+        0.038074368243520465
+      ],
+      "broken_swap_minus_same_ci": [
+        -0.007962419364685292,
+        0.04809486620055867
+      ]
+    },
+    "w2of8": {
+      "swap": {
+        "fixed": 0.3712574850299401,
+        "broken": 0.3562091503267974,
+        "follows_donor": 0.4203125
+      },
+      "same": {
+        "fixed": 0.2874251497005988,
+        "broken": 0.238562091503268,
+        "follows_donor": 0.3875
+      },
+      "fixed_swap_minus_same_ci": [
+        0.03657571452086603,
+        0.12372951804815517
+      ],
+      "broken_swap_minus_same_ci": [
+        0.07828513186743656,
+        0.1561158468122689
+      ]
+    },
+    "w3of8": {
+      "swap": {
+        "fixed": 0.38173652694610777,
+        "broken": 0.36437908496732024,
+        "follows_donor": 0.39609375
+      },
+      "same": {
+        "fixed": 0.23203592814371257,
+        "broken": 0.23039215686274508,
+        "follows_donor": 0.3453125
+      },
+      "fixed_swap_minus_same_ci": [
+        0.10644047445303895,
+        0.19351170493711115
+      ],
+      "broken_swap_minus_same_ci": [
+        0.07717422278727964,
+        0.18984063801860412
+      ]
+    },
+    "w4of8": {
+      "swap": {
+        "fixed": 0.21706586826347304,
+        "broken": 0.23039215686274508,
+        "follows_donor": 0.171875
+      },
+      "same": {
+        "fixed": 0.1437125748502994,
+        "broken": 0.18627450980392157,
+        "follows_donor": 0.15546875
+      },
+      "fixed_swap_minus_same_ci": [
+        0.035325481914297865,
+        0.115101573207932
+      ],
+      "broken_swap_minus_same_ci": [
+        0.003315264070526857,
+        0.07932922019382463
+      ]
+    },
+    "w5of8": {
+      "swap": {
+        "fixed": 0.10329341317365269,
+        "broken": 0.10457516339869281,
+        "follows_donor": 0.0296875
+      },
+      "same": {
+        "fixed": 0.0748502994011976,
+        "broken": 0.09803921568627451,
+        "follows_donor": 0.03125
+      },
+      "fixed_swap_minus_same_ci": [
+        0.0014212827988338288,
+        0.056115479846551124
+      ],
+      "broken_swap_minus_same_ci": [
+        -0.020131749323363913,
+        0.03300740521813374
+      ]
+    },
+    "w6of8": {
+      "swap": {
+        "fixed": 0.07634730538922156,
+        "broken": 0.07026143790849673,
+        "follows_donor": 0.0125
+      },
+      "same": {
+        "fixed": 0.041916167664670656,
+        "broken": 0.058823529411764705,
+        "follows_donor": 0.01328125
+      },
+      "fixed_swap_minus_same_ci": [
+        0.019028052525048536,
+        0.052007878281327385
+      ],
+      "broken_swap_minus_same_ci": [
+        -0.00636968071597639,
+        0.03110427290311236
+      ]
+    },
+    "w7of8": {
+      "swap": {
+        "fixed": 0.06287425149700598,
+        "broken": 0.08333333333333333,
+        "follows_donor": 0.01015625
+      },
+      "same": {
+        "fixed": 0.0344311377245509,
+        "broken": 0.0784313725490196,
+        "follows_donor": 0.0140625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.01283251698372954,
+        0.044511131859886074
+      ],
+      "broken_swap_minus_same_ci": [
+        -0.017167891929110474,
+        0.029366187593947827
+      ]
+    },
+    "w8of8": {
+      "swap": {
+        "fixed": 0.1437125748502994,
+        "broken": 0.7859477124183006,
+        "follows_donor": 0.3375
+      },
+      "same": {
+        "fixed": 0.0658682634730539,
+        "broken": 0.6078431372549019,
+        "follows_donor": 0.309375
+      },
+      "fixed_swap_minus_same_ci": [
+        0.04697342341452493,
+        0.11144545345998728
+      ],
+      "broken_swap_minus_same_ci": [
+        0.11430185489790565,
+        0.2420503840700849
+      ]
+    },
+    "first1of8": {
+      "swap": {
+        "fixed": 0.1721556886227545,
+        "broken": 0.17320261437908496,
+        "follows_donor": 0.140625
+      },
+      "same": {
+        "fixed": 0.1631736526946108,
+        "broken": 0.15359477124183007,
+        "follows_donor": 0.125
+      },
+      "fixed_swap_minus_same_ci": [
+        -0.015992540012022393,
+        0.038074368243520465
+      ],
+      "broken_swap_minus_same_ci": [
+        -0.007962419364685292,
+        0.04809486620055867
+      ]
+    },
+    "first2of8": {
+      "swap": {
+        "fixed": 0.40718562874251496,
+        "broken": 0.4019607843137255,
+        "follows_donor": 0.48203125
+      },
+      "same": {
+        "fixed": 0.3158682634730539,
+        "broken": 0.25326797385620914,
+        "follows_donor": 0.4515625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.05751160647428145,
+        0.12647991497483954
+      ],
+      "broken_swap_minus_same_ci": [
+        0.09338280185976613,
+        0.20164718965582237
+      ]
+    },
+    "first3of8": {
+      "swap": {
+        "fixed": 0.5523952095808383,
+        "broken": 0.49673202614379086,
+        "follows_donor": 0.70625
+      },
+      "same": {
+        "fixed": 0.2934131736526946,
+        "broken": 0.2565359477124183,
+        "follows_donor": 0.665625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.2071314303561504,
+        0.30759775285274754
+      ],
+      "broken_swap_minus_same_ci": [
+        0.18040619408707503,
+        0.30628605769230766
+      ]
+    },
+    "first4of8": {
+      "swap": {
+        "fixed": 0.6332335329341318,
+        "broken": 0.5522875816993464,
+        "follows_donor": 0.78984375
+      },
+      "same": {
+        "fixed": 0.27095808383233533,
+        "broken": 0.23039215686274508,
+        "follows_donor": 0.75390625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.3076802507836991,
+        0.41813719905825164
+      ],
+      "broken_swap_minus_same_ci": [
+        0.25616896802789735,
+        0.38854626878761633
+      ]
+    },
+    "first5of8": {
+      "swap": {
+        "fixed": 0.6586826347305389,
+        "broken": 0.6029411764705882,
+        "follows_donor": 0.83125
+      },
+      "same": {
+        "fixed": 0.25748502994011974,
+        "broken": 0.21895424836601307,
+        "follows_donor": 0.7953125
+      },
+      "fixed_swap_minus_same_ci": [
+        0.34180936988153326,
+        0.4567359108629956
+      ],
+      "broken_swap_minus_same_ci": [
+        0.32123728675099056,
+        0.44084735901591654
+      ]
+    },
+    "first6of8": {
+      "swap": {
+        "fixed": 0.6766467065868264,
+        "broken": 0.6160130718954249,
+        "follows_donor": 0.8578125
+      },
+      "same": {
+        "fixed": 0.25149700598802394,
+        "broken": 0.2042483660130719,
+        "follows_donor": 0.82265625
+      },
+      "fixed_swap_minus_same_ci": [
+        0.371169636311478,
+        0.4754013062409289
+      ],
+      "broken_swap_minus_same_ci": [
+        0.3497324659213422,
+        0.4709598863019386
+      ]
+    },
+    "first7of8": {
+      "swap": {
+        "fixed": 0.6901197604790419,
+        "broken": 0.6405228758169934,
+        "follows_donor": 0.87421875
+      },
+      "same": {
+        "fixed": 0.23952095808383234,
+        "broken": 0.19934640522875818,
+        "follows_donor": 0.84609375
+      },
+      "fixed_swap_minus_same_ci": [
+        0.39936753720148804,
+        0.4976292378151383
+      ],
+      "broken_swap_minus_same_ci": [
+        0.3834007591649186,
+        0.49764632086455995
+      ]
+    }
+  }
+}

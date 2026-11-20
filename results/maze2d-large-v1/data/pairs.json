@@ -1,0 +1,1314 @@
+{
+  "pairs": [
+    {
+      "start_cell": [
+        7,
+        2
+      ],
+      "goal_cell": [
+        5,
+        4
+      ],
+      "n": 200,
+      "n_fail": 137,
+      "failure_rate": 0.685
+    },
+    {
+      "start_cell": [
+        1,
+        4
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 106,
+      "failure_rate": 0.53
+    },
+    {
+      "start_cell": [
+        7,
+        9
+      ],
+      "goal_cell": [
+        1,
+        7
+      ],
+      "n": 200,
+      "n_fail": 104,
+      "failure_rate": 0.52
+    },
+    {
+      "start_cell": [
+        7,
+        9
+      ],
+      "goal_cell": [
+        3,
+        4
+      ],
+      "n": 200,
+      "n_fail": 101,
+      "failure_rate": 0.505
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        7,
+        6
+      ],
+      "n": 200,
+      "n_fail": 100,
+      "failure_rate": 0.5
+    },
+    {
+      "start_cell": [
+        5,
+        9
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 97,
+      "failure_rate": 0.485
+    },
+    {
+      "start_cell": [
+        6,
+        4
+      ],
+      "goal_cell": [
+        7,
+        1
+      ],
+      "n": 200,
+      "n_fail": 95,
+      "failure_rate": 0.475
+    },
+    {
+      "start_cell": [
+        5,
+        1
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 95,
+      "failure_rate": 0.475
+    },
+    {
+      "start_cell": [
+        1,
+        10
+      ],
+      "goal_cell": [
+        2,
+        8
+      ],
+      "n": 200,
+      "n_fail": 92,
+      "failure_rate": 0.46
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        6,
+        8
+      ],
+      "n": 200,
+      "n_fail": 92,
+      "failure_rate": 0.46
+    },
+    {
+      "start_cell": [
+        5,
+        9
+      ],
+      "goal_cell": [
+        7,
+        10
+      ],
+      "n": 200,
+      "n_fail": 90,
+      "failure_rate": 0.45
+    },
+    {
+      "start_cell": [
+        2,
+        10
+      ],
+      "goal_cell": [
+        7,
+        2
+      ],
+      "n": 200,
+      "n_fail": 89,
+      "failure_rate": 0.445
+    },
+    {
+      "start_cell": [
+        1,
+        10
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 87,
+      "failure_rate": 0.435
+    },
+    {
+      "start_cell": [
+        3,
+        9
+      ],
+      "goal_cell": [
+        6,
+        2
+      ],
+      "n": 200,
+      "n_fail": 86,
+      "failure_rate": 0.43
+    },
+    {
+      "start_cell": [
+        2,
+        8
+      ],
+      "goal_cell": [
+        5,
+        10
+      ],
+      "n": 200,
+      "n_fail": 81,
+      "failure_rate": 0.405
+    },
+    {
+      "start_cell": [
+        7,
+        8
+      ],
+      "goal_cell": [
+        1,
+        9
+      ],
+      "n": 200,
+      "n_fail": 78,
+      "failure_rate": 0.39
+    },
+    {
+      "start_cell": [
+        2,
+        10
+      ],
+      "goal_cell": [
+        3,
+        9
+      ],
+      "n": 200,
+      "n_fail": 77,
+      "failure_rate": 0.385
+    },
+    {
+      "start_cell": [
+        2,
+        8
+      ],
+      "goal_cell": [
+        6,
+        8
+      ],
+      "n": 200,
+      "n_fail": 72,
+      "failure_rate": 0.36
+    },
+    {
+      "start_cell": [
+        3,
+        9
+      ],
+      "goal_cell": [
+        7,
+        9
+      ],
+      "n": 200,
+      "n_fail": 71,
+      "failure_rate": 0.355
+    },
+    {
+      "start_cell": [
+        3,
+        10
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 69,
+      "failure_rate": 0.345
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        7,
+        9
+      ],
+      "n": 200,
+      "n_fail": 68,
+      "failure_rate": 0.34
+    },
+    {
+      "start_cell": [
+        4,
+        1
+      ],
+      "goal_cell": [
+        1,
+        2
+      ],
+      "n": 200,
+      "n_fail": 67,
+      "failure_rate": 0.335
+    },
+    {
+      "start_cell": [
+        1,
+        3
+      ],
+      "goal_cell": [
+        1,
+        2
+      ],
+      "n": 200,
+      "n_fail": 66,
+      "failure_rate": 0.33
+    },
+    {
+      "start_cell": [
+        1,
+        10
+      ],
+      "goal_cell": [
+        7,
+        10
+      ],
+      "n": 200,
+      "n_fail": 66,
+      "failure_rate": 0.33
+    },
+    {
+      "start_cell": [
+        5,
+        10
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 65,
+      "failure_rate": 0.325
+    },
+    {
+      "start_cell": [
+        1,
+        1
+      ],
+      "goal_cell": [
+        2,
+        6
+      ],
+      "n": 200,
+      "n_fail": 65,
+      "failure_rate": 0.325
+    },
+    {
+      "start_cell": [
+        3,
+        3
+      ],
+      "goal_cell": [
+        5,
+        2
+      ],
+      "n": 200,
+      "n_fail": 64,
+      "failure_rate": 0.32
+    },
+    {
+      "start_cell": [
+        5,
+        6
+      ],
+      "goal_cell": [
+        1,
+        9
+      ],
+      "n": 200,
+      "n_fail": 63,
+      "failure_rate": 0.315
+    },
+    {
+      "start_cell": [
+        1,
+        2
+      ],
+      "goal_cell": [
+        2,
+        8
+      ],
+      "n": 200,
+      "n_fail": 62,
+      "failure_rate": 0.31
+    },
+    {
+      "start_cell": [
+        5,
+        7
+      ],
+      "goal_cell": [
+        1,
+        10
+      ],
+      "n": 200,
+      "n_fail": 62,
+      "failure_rate": 0.31
+    },
+    {
+      "start_cell": [
+        5,
+        8
+      ],
+      "goal_cell": [
+        2,
+        8
+      ],
+      "n": 200,
+      "n_fail": 56,
+      "failure_rate": 0.28
+    },
+    {
+      "start_cell": [
+        3,
+        2
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 53,
+      "failure_rate": 0.265
+    },
+    {
+      "start_cell": [
+        1,
+        4
+      ],
+      "goal_cell": [
+        7,
+        2
+      ],
+      "n": 200,
+      "n_fail": 47,
+      "failure_rate": 0.235
+    },
+    {
+      "start_cell": [
+        5,
+        10
+      ],
+      "goal_cell": [
+        1,
+        9
+      ],
+      "n": 200,
+      "n_fail": 45,
+      "failure_rate": 0.225
+    },
+    {
+      "start_cell": [
+        3,
+        6
+      ],
+      "goal_cell": [
+        2,
+        10
+      ],
+      "n": 200,
+      "n_fail": 45,
+      "failure_rate": 0.225
+    },
+    {
+      "start_cell": [
+        3,
+        10
+      ],
+      "goal_cell": [
+        7,
+        8
+      ],
+      "n": 200,
+      "n_fail": 45,
+      "failure_rate": 0.225
+    },
+    {
+      "start_cell": [
+        1,
+        7
+      ],
+      "goal_cell": [
+        4,
+        1
+      ],
+      "n": 200,
+      "n_fail": 40,
+      "failure_rate": 0.2
+    },
+    {
+      "start_cell": [
+        3,
+        5
+      ],
+      "goal_cell": [
+        2,
+        6
+      ],
+      "n": 200,
+      "n_fail": 37,
+      "failure_rate": 0.185
+    },
+    {
+      "start_cell": [
+        6,
+        6
+      ],
+      "goal_cell": [
+        6,
+        8
+      ],
+      "n": 200,
+      "n_fail": 36,
+      "failure_rate": 0.18
+    },
+    {
+      "start_cell": [
+        1,
+        6
+      ],
+      "goal_cell": [
+        1,
+        1
+      ],
+      "n": 200,
+      "n_fail": 36,
+      "failure_rate": 0.18
+    },
+    {
+      "start_cell": [
+        5,
+        1
+      ],
+      "goal_cell": [
+        1,
+        3
+      ],
+      "n": 200,
+      "n_fail": 34,
+      "failure_rate": 0.17
+    },
+    {
+      "start_cell": [
+        6,
+        6
+      ],
+      "goal_cell": [
+        7,
+        8
+      ],
+      "n": 200,
+      "n_fail": 34,
+      "failure_rate": 0.17
+    },
+    {
+      "start_cell": [
+        5,
+        6
+      ],
+      "goal_cell": [
+        1,
+        6
+      ],
+      "n": 200,
+      "n_fail": 34,
+      "failure_rate": 0.17
+    },
+    {
+      "start_cell": [
+        3,
+        3
+      ],
+      "goal_cell": [
+        7,
+        2
+      ],
+      "n": 200,
+      "n_fail": 33,
+      "failure_rate": 0.165
+    },
+    {
+      "start_cell": [
+        1,
+        2
+      ],
+      "goal_cell": [
+        7,
+        6
+      ],
+      "n": 200,
+      "n_fail": 30,
+      "failure_rate": 0.15
+    },
+    {
+      "start_cell": [
+        7,
+        5
+      ],
+      "goal_cell": [
+        3,
+        1
+      ],
+      "n": 200,
+      "n_fail": 28,
+      "failure_rate": 0.14
+    },
+    {
+      "start_cell": [
+        3,
+        10
+      ],
+      "goal_cell": [
+        5,
+        9
+      ],
+      "n": 200,
+      "n_fail": 28,
+      "failure_rate": 0.14
+    },
+    {
+      "start_cell": [
+        1,
+        2
+      ],
+      "goal_cell": [
+        3,
+        3
+      ],
+      "n": 200,
+      "n_fail": 26,
+      "failure_rate": 0.13
+    },
+    {
+      "start_cell": [
+        5,
+        7
+      ],
+      "goal_cell": [
+        6,
+        6
+      ],
+      "n": 200,
+      "n_fail": 26,
+      "failure_rate": 0.13
+    },
+    {
+      "start_cell": [
+        2,
+        6
+      ],
+      "goal_cell": [
+        2,
+        1
+      ],
+      "n": 200,
+      "n_fail": 22,
+      "failure_rate": 0.11
+    }
+  ],
+  "mixed": [
+    {
+      "start_cell": [
+        7,
+        2
+      ],
+      "goal_cell": [
+        5,
+        4
+      ],
+      "n": 200,
+      "n_fail": 137,
+      "failure_rate": 0.685
+    },
+    {
+      "start_cell": [
+        1,
+        4
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 106,
+      "failure_rate": 0.53
+    },
+    {
+      "start_cell": [
+        7,
+        9
+      ],
+      "goal_cell": [
+        1,
+        7
+      ],
+      "n": 200,
+      "n_fail": 104,
+      "failure_rate": 0.52
+    },
+    {
+      "start_cell": [
+        7,
+        9
+      ],
+      "goal_cell": [
+        3,
+        4
+      ],
+      "n": 200,
+      "n_fail": 101,
+      "failure_rate": 0.505
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        7,
+        6
+      ],
+      "n": 200,
+      "n_fail": 100,
+      "failure_rate": 0.5
+    },
+    {
+      "start_cell": [
+        5,
+        9
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 97,
+      "failure_rate": 0.485
+    },
+    {
+      "start_cell": [
+        6,
+        4
+      ],
+      "goal_cell": [
+        7,
+        1
+      ],
+      "n": 200,
+      "n_fail": 95,
+      "failure_rate": 0.475
+    },
+    {
+      "start_cell": [
+        5,
+        1
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 95,
+      "failure_rate": 0.475
+    },
+    {
+      "start_cell": [
+        1,
+        10
+      ],
+      "goal_cell": [
+        2,
+        8
+      ],
+      "n": 200,
+      "n_fail": 92,
+      "failure_rate": 0.46
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        6,
+        8
+      ],
+      "n": 200,
+      "n_fail": 92,
+      "failure_rate": 0.46
+    },
+    {
+      "start_cell": [
+        5,
+        9
+      ],
+      "goal_cell": [
+        7,
+        10
+      ],
+      "n": 200,
+      "n_fail": 90,
+      "failure_rate": 0.45
+    },
+    {
+      "start_cell": [
+        2,
+        10
+      ],
+      "goal_cell": [
+        7,
+        2
+      ],
+      "n": 200,
+      "n_fail": 89,
+      "failure_rate": 0.445
+    },
+    {
+      "start_cell": [
+        1,
+        10
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 87,
+      "failure_rate": 0.435
+    },
+    {
+      "start_cell": [
+        3,
+        9
+      ],
+      "goal_cell": [
+        6,
+        2
+      ],
+      "n": 200,
+      "n_fail": 86,
+      "failure_rate": 0.43
+    },
+    {
+      "start_cell": [
+        2,
+        8
+      ],
+      "goal_cell": [
+        5,
+        10
+      ],
+      "n": 200,
+      "n_fail": 81,
+      "failure_rate": 0.405
+    },
+    {
+      "start_cell": [
+        7,
+        8
+      ],
+      "goal_cell": [
+        1,
+        9
+      ],
+      "n": 200,
+      "n_fail": 78,
+      "failure_rate": 0.39
+    },
+    {
+      "start_cell": [
+        2,
+        10
+      ],
+      "goal_cell": [
+        3,
+        9
+      ],
+      "n": 200,
+      "n_fail": 77,
+      "failure_rate": 0.385
+    },
+    {
+      "start_cell": [
+        2,
+        8
+      ],
+      "goal_cell": [
+        6,
+        8
+      ],
+      "n": 200,
+      "n_fail": 72,
+      "failure_rate": 0.36
+    },
+    {
+      "start_cell": [
+        3,
+        9
+      ],
+      "goal_cell": [
+        7,
+        9
+      ],
+      "n": 200,
+      "n_fail": 71,
+      "failure_rate": 0.355
+    },
+    {
+      "start_cell": [
+        3,
+        10
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 69,
+      "failure_rate": 0.345
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        7,
+        9
+      ],
+      "n": 200,
+      "n_fail": 68,
+      "failure_rate": 0.34
+    },
+    {
+      "start_cell": [
+        4,
+        1
+      ],
+      "goal_cell": [
+        1,
+        2
+      ],
+      "n": 200,
+      "n_fail": 67,
+      "failure_rate": 0.335
+    },
+    {
+      "start_cell": [
+        1,
+        3
+      ],
+      "goal_cell": [
+        1,
+        2
+      ],
+      "n": 200,
+      "n_fail": 66,
+      "failure_rate": 0.33
+    },
+    {
+      "start_cell": [
+        1,
+        10
+      ],
+      "goal_cell": [
+        7,
+        10
+      ],
+      "n": 200,
+      "n_fail": 66,
+      "failure_rate": 0.33
+    },
+    {
+      "start_cell": [
+        5,
+        10
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 65,
+      "failure_rate": 0.325
+    },
+    {
+      "start_cell": [
+        1,
+        1
+      ],
+      "goal_cell": [
+        2,
+        6
+      ],
+      "n": 200,
+      "n_fail": 65,
+      "failure_rate": 0.325
+    },
+    {
+      "start_cell": [
+        3,
+        3
+      ],
+      "goal_cell": [
+        5,
+        2
+      ],
+      "n": 200,
+      "n_fail": 64,
+      "failure_rate": 0.32
+    },
+    {
+      "start_cell": [
+        5,
+        6
+      ],
+      "goal_cell": [
+        1,
+        9
+      ],
+      "n": 200,
+      "n_fail": 63,
+      "failure_rate": 0.315
+    },
+    {
+      "start_cell": [
+        1,
+        2
+      ],
+      "goal_cell": [
+        2,
+        8
+      ],
+      "n": 200,
+      "n_fail": 62,
+      "failure_rate": 0.31
+    },
+    {
+      "start_cell": [
+        5,
+        7
+      ],
+      "goal_cell": [
+        1,
+        10
+      ],
+      "n": 200,
+      "n_fail": 62,
+      "failure_rate": 0.31
+    },
+    {
+      "start_cell": [
+        5,
+        8
+      ],
+      "goal_cell": [
+        2,
+        8
+      ],
+      "n": 200,
+      "n_fail": 56,
+      "failure_rate": 0.28
+    },
+    {
+      "start_cell": [
+        3,
+        2
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 53,
+      "failure_rate": 0.265
+    },
+    {
+      "start_cell": [
+        1,
+        4
+      ],
+      "goal_cell": [
+        7,
+        2
+      ],
+      "n": 200,
+      "n_fail": 47,
+      "failure_rate": 0.235
+    },
+    {
+      "start_cell": [
+        5,
+        10
+      ],
+      "goal_cell": [
+        1,
+        9
+      ],
+      "n": 200,
+      "n_fail": 45,
+      "failure_rate": 0.225
+    },
+    {
+      "start_cell": [
+        3,
+        6
+      ],
+      "goal_cell": [
+        2,
+        10
+      ],
+      "n": 200,
+      "n_fail": 45,
+      "failure_rate": 0.225
+    },
+    {
+      "start_cell": [
+        3,
+        10
+      ],
+      "goal_cell": [
+        7,
+        8
+      ],
+      "n": 200,
+      "n_fail": 45,
+      "failure_rate": 0.225
+    },
+    {
+      "start_cell": [
+        1,
+        7
+      ],
+      "goal_cell": [
+        4,
+        1
+      ],
+      "n": 200,
+      "n_fail": 40,
+      "failure_rate": 0.2
+    },
+    {
+      "start_cell": [
+        3,
+        5
+      ],
+      "goal_cell": [
+        2,
+        6
+      ],
+      "n": 200,
+      "n_fail": 37,
+      "failure_rate": 0.185
+    },
+    {
+      "start_cell": [
+        6,
+        6
+      ],
+      "goal_cell": [
+        6,
+        8
+      ],
+      "n": 200,
+      "n_fail": 36,
+      "failure_rate": 0.18
+    },
+    {
+      "start_cell": [
+        1,
+        6
+      ],
+      "goal_cell": [
+        1,
+        1
+      ],
+      "n": 200,
+      "n_fail": 36,
+      "failure_rate": 0.18
+    },
+    {
+      "start_cell": [
+        5,
+        1
+      ],
+      "goal_cell": [
+        1,
+        3
+      ],
+      "n": 200,
+      "n_fail": 34,
+      "failure_rate": 0.17
+    },
+    {
+      "start_cell": [
+        6,
+        6
+      ],
+      "goal_cell": [
+        7,
+        8
+      ],
+      "n": 200,
+      "n_fail": 34,
+      "failure_rate": 0.17
+    },
+    {
+      "start_cell": [
+        5,
+        6
+      ],
+      "goal_cell": [
+        1,
+        6
+      ],
+      "n": 200,
+      "n_fail": 34,
+      "failure_rate": 0.17
+    },
+    {
+      "start_cell": [
+        3,
+        3
+      ],
+      "goal_cell": [
+        7,
+        2
+      ],
+      "n": 200,
+      "n_fail": 33,
+      "failure_rate": 0.165
+    },
+    {
+      "start_cell": [
+        1,
+        2
+      ],
+      "goal_cell": [
+        7,
+        6
+      ],
+      "n": 200,
+      "n_fail": 30,
+      "failure_rate": 0.15
+    },
+    {
+      "start_cell": [
+        7,
+        5
+      ],
+      "goal_cell": [
+        3,
+        1
+      ],
+      "n": 200,
+      "n_fail": 28,
+      "failure_rate": 0.14
+    },
+    {
+      "start_cell": [
+        3,
+        10
+      ],
+      "goal_cell": [
+        5,
+        9
+      ],
+      "n": 200,
+      "n_fail": 28,
+      "failure_rate": 0.14
+    },
+    {
+      "start_cell": [
+        1,
+        2
+      ],
+      "goal_cell": [
+        3,
+        3
+      ],
+      "n": 200,
+      "n_fail": 26,
+      "failure_rate": 0.13
+    },
+    {
+      "start_cell": [
+        5,
+        7
+      ],
+      "goal_cell": [
+        6,
+        6
+      ],
+      "n": 200,
+      "n_fail": 26,
+      "failure_rate": 0.13
+    },
+    {
+      "start_cell": [
+        2,
+        6
+      ],
+      "goal_cell": [
+        2,
+        1
+      ],
+      "n": 200,
+      "n_fail": 22,
+      "failure_rate": 0.11
+    }
+  ],
+  "args": {
+    "plans_dir": "<repo>/runs/maze2d-large-v1_full/acts/pairs_train/maze2d-large-v1/2026-11-17_17-04-29/",
+    "overlap_threshold": 0.05,
+    "mixed_low": 0.1,
+    "mixed_high": 0.9,
+    "min_plans": 20,
+    "max_mixed": 0
+  }
+}

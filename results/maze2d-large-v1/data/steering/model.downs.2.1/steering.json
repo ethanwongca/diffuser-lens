@@ -1,0 +1,3984 @@
+{
+  "args": {
+    "extra_args": [],
+    "description": null,
+    "argument_default": null,
+    "prefix_chars": "-",
+    "conflict_handler": "error",
+    "prog": "steer.py",
+    "usage": null,
+    "epilog": null,
+    "fromfile_prefix_chars": null,
+    "add_help": true,
+    "allow_abbrev": true,
+    "exit_on_error": true,
+    "args_from_configs": [],
+    "dataset": "maze2d-large-v1",
+    "config": "config.maze2d",
+    "block": "model.downs.2.1",
+    "sae_path": "<repo>/runs/maze2d-large-v1_full/sae/model.downs.2.1_k16_hidden4096_auxk256_bs4096_lr0.0001/final",
+    "features_dir": "<repo>/runs/maze2d-large-v1_full/results/features",
+    "pairs": "<repo>/runs/maze2d-large-v1_full/pairs.json",
+    "min_failure_rate": 0.05,
+    "min_plans": 20,
+    "max_pairs": 8,
+    "n_conditions": 8,
+    "plans_per_condition": 20,
+    "alphas": "1,2,4,8,16",
+    "ranges": "early,middle,late",
+    "variants": "sae,sae_masked,sae_neg_fail,random,raw_direction,probe_sae,probe_raw,pair_sae,pair_raw,ablate_fail",
+    "mask_frac": 0.25,
+    "n_ablate": 10,
+    "n_bootstrap": 1000,
+    "seed_start": 40000,
+    "no_rollouts": false,
+    "overlap_threshold": 0.05,
+    "out_path": "<repo>/runs/maze2d-large-v1_full/results/steering",
+    "batch_size": 1,
+    "device": "cuda",
+    "horizon": 384,
+    "n_diffusion_steps": 256,
+    "normalizer": "LimitsNormalizer",
+    "vis_freq": 10,
+    "logbase": "logs",
+    "prefix": "plans/release",
+    "exp_name": "plans/release_H384_T256_LimitsNormalizer_b1_condFalse",
+    "suffix": "0",
+    "conditional": false,
+    "diffusion_loadpath": "diffusion/H384_T256",
+    "diffusion_epoch": "latest",
+    "commit": "13b4d404bdbd9d0d74c08d5a51ee39f84e765830 maze2d",
+    "savepath": "logs/maze2d-large-v1/plans/release_H384_T256_LimitsNormalizer_b1_condFalse/0"
+  },
+  "candidates": {
+    "success_feature": 3023,
+    "failure_feature": 3723,
+    "wall_feature": 2479,
+    "wall_feature_rho": -0.04582845767591901,
+    "wall_feature_selectivity": -2.4974836491350345,
+    "wall_threshold": 0.99072265625,
+    "act_scale": {
+      "success_feature": 0.7528698444366455,
+      "failure_feature": 0.6102113723754883,
+      "wall_feature": 1.1449936628341675
+    }
+  },
+  "random_feature": 2917,
+  "scale": 0.6765979528427124,
+  "per_range_features": {
+    "early": {
+      "success_feature": 3023,
+      "failure_feature": 1790,
+      "ablate_features": [
+        1790,
+        2566,
+        1445,
+        696,
+        2408,
+        1611,
+        1548,
+        3235,
+        2571,
+        1906
+      ]
+    },
+    "middle": {
+      "success_feature": 3023,
+      "failure_feature": 3723,
+      "ablate_features": [
+        3723,
+        3506,
+        3527,
+        1548,
+        3519,
+        3135,
+        3003,
+        1611,
+        3375,
+        2566
+      ]
+    },
+    "late": {
+      "success_feature": 3428,
+      "failure_feature": 3723,
+      "ablate_features": [
+        3723,
+        3506,
+        3003,
+        3527,
+        3135,
+        1548,
+        1906,
+        3375,
+        1067,
+        1771
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "start_cell": [
+        7,
+        2
+      ],
+      "goal_cell": [
+        5,
+        4
+      ],
+      "n": 200,
+      "n_fail": 137,
+      "failure_rate": 0.685
+    },
+    {
+      "start_cell": [
+        1,
+        4
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 106,
+      "failure_rate": 0.53
+    },
+    {
+      "start_cell": [
+        7,
+        9
+      ],
+      "goal_cell": [
+        1,
+        7
+      ],
+      "n": 200,
+      "n_fail": 104,
+      "failure_rate": 0.52
+    },
+    {
+      "start_cell": [
+        7,
+        9
+      ],
+      "goal_cell": [
+        3,
+        4
+      ],
+      "n": 200,
+      "n_fail": 101,
+      "failure_rate": 0.505
+    },
+    {
+      "start_cell": [
+        3,
+        8
+      ],
+      "goal_cell": [
+        7,
+        6
+      ],
+      "n": 200,
+      "n_fail": 100,
+      "failure_rate": 0.5
+    },
+    {
+      "start_cell": [
+        5,
+        9
+      ],
+      "goal_cell": [
+        3,
+        8
+      ],
+      "n": 200,
+      "n_fail": 97,
+      "failure_rate": 0.485
+    },
+    {
+      "start_cell": [
+        6,
+        4
+      ],
+      "goal_cell": [
+        7,
+        1
+      ],
+      "n": 200,
+      "n_fail": 95,
+      "failure_rate": 0.475
+    },
+    {
+      "start_cell": [
+        5,
+        1
+      ],
+      "goal_cell": [
+        3,
+        10
+      ],
+      "n": 200,
+      "n_fail": 95,
+      "failure_rate": 0.475
+    }
+  ],
+  "n_plans": 1280,
+  "configs": {
+    "baseline": {
+      "collision_rate": 0.521875,
+      "fixed_rate": 0.0,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.0,
+      "jerk_ratio": 1.0,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.44375,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.0,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.0
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_a1_early": {
+      "collision_rate": 0.55390625,
+      "fixed_rate": 0.11526946107784432,
+      "broken_rate": 0.19281045751633988,
+      "l2_to_baseline": 0.24997980892658234,
+      "jerk_ratio": 1.0071005821228027,
+      "per_pair_collision_rate": [
+        0.66875,
+        0.53125,
+        0.625,
+        0.64375,
+        0.425,
+        0.475,
+        0.475,
+        0.5875
+      ],
+      "delta_collision_ci": [
+        0.005468749999999911,
+        0.05624999999999997
+      ],
+      "net_ci": [
+        -0.12075036127174316,
+        -0.025394751224367507
+      ],
+      "rollout_success": 0.653125,
+      "fixed_and_reaches_goal": 0.08682634730538923
+    },
+    "sae_a1_middle": {
+      "collision_rate": 0.52890625,
+      "fixed_rate": 0.03143712574850299,
+      "broken_rate": 0.049019607843137254,
+      "l2_to_baseline": 0.048259757459163666,
+      "jerk_ratio": 1.0004243850708008,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.46875,
+        0.60625,
+        0.43125,
+        0.4875,
+        0.53125,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.0031250000000000444,
+        0.017207031250000004
+      ],
+      "net_ci": [
+        -0.03762867129574325,
+        0.0032249695392550137
+      ],
+      "rollout_success": 0.6625,
+      "fixed_and_reaches_goal": 0.02245508982035928
+    },
+    "sae_a1_late": {
+      "collision_rate": 0.54375,
+      "fixed_rate": 0.08233532934131736,
+      "broken_rate": 0.13562091503267973,
+      "l2_to_baseline": 0.06702718883752823,
+      "jerk_ratio": 1.0033503770828247,
+      "per_pair_collision_rate": [
+        0.825,
+        0.56875,
+        0.49375,
+        0.61875,
+        0.33125,
+        0.44375,
+        0.475,
+        0.59375
+      ],
+      "delta_collision_ci": [
+        -0.008613281250000009,
+        0.04921874999999998
+      ],
+      "net_ci": [
+        -0.1136982878907643,
+        0.009372667006770495
+      ],
+      "rollout_success": 0.653125,
+      "fixed_and_reaches_goal": 0.038922155688622756
+    },
+    "sae_a2_early": {
+      "collision_rate": 0.58984375,
+      "fixed_rate": 0.1781437125748503,
+      "broken_rate": 0.3366013071895425,
+      "l2_to_baseline": 0.5134257674217224,
+      "jerk_ratio": 1.0345486402511597,
+      "per_pair_collision_rate": [
+        0.76875,
+        0.53125,
+        0.76875,
+        0.8,
+        0.43125,
+        0.45625,
+        0.475,
+        0.4875
+      ],
+      "delta_collision_ci": [
+        0.025000000000000022,
+        0.11093749999999997
+      ],
+      "net_ci": [
+        -0.24262886672751213,
+        -0.06795434515376497
+      ],
+      "rollout_success": 0.6328125,
+      "fixed_and_reaches_goal": 0.13922155688622753
+    },
+    "sae_a2_middle": {
+      "collision_rate": 0.55078125,
+      "fixed_rate": 0.04940119760479042,
+      "broken_rate": 0.11437908496732026,
+      "l2_to_baseline": 0.13596110045909882,
+      "jerk_ratio": 1.0148969888687134,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.525,
+        0.575,
+        0.625,
+        0.43125,
+        0.51875,
+        0.525,
+        0.5875
+      ],
+      "delta_collision_ci": [
+        0.01171875,
+        0.046875
+      ],
+      "net_ci": [
+        -0.09841447823726183,
+        -0.031073869248558025
+      ],
+      "rollout_success": 0.6515625,
+      "fixed_and_reaches_goal": 0.03293413173652695
+    },
+    "sae_a2_late": {
+      "collision_rate": 0.61640625,
+      "fixed_rate": 0.11826347305389222,
+      "broken_rate": 0.32679738562091504,
+      "l2_to_baseline": 0.13671496510505676,
+      "jerk_ratio": 1.0218911170959473,
+      "per_pair_collision_rate": [
+        0.99375,
+        0.65625,
+        0.625,
+        0.69375,
+        0.275,
+        0.41875,
+        0.64375,
+        0.625
+      ],
+      "delta_collision_ci": [
+        0.05078125,
+        0.1343945312499999
+      ],
+      "net_ci": [
+        -0.30440103072022834,
+        -0.10906828126341482
+      ],
+      "rollout_success": 0.63671875,
+      "fixed_and_reaches_goal": 0.06736526946107785
+    },
+    "sae_a4_early": {
+      "collision_rate": 0.70078125,
+      "fixed_rate": 0.1691616766467066,
+      "broken_rate": 0.5588235294117647,
+      "l2_to_baseline": 0.9894055724143982,
+      "jerk_ratio": 1.121464729309082,
+      "per_pair_collision_rate": [
+        0.9625,
+        0.59375,
+        0.9125,
+        0.8625,
+        0.56875,
+        0.53125,
+        0.60625,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        0.13203125000000004,
+        0.22580078125000003
+      ],
+      "net_ci": [
+        -0.4807510350915245,
+        -0.2956857934207278
+      ],
+      "rollout_success": 0.54921875,
+      "fixed_and_reaches_goal": 0.12574850299401197
+    },
+    "sae_a4_middle": {
+      "collision_rate": 0.70546875,
+      "fixed_rate": 0.05239520958083832,
+      "broken_rate": 0.4411764705882353,
+      "l2_to_baseline": 0.5815021395683289,
+      "jerk_ratio": 1.1347951889038086,
+      "per_pair_collision_rate": [
+        0.675,
+        0.6625,
+        0.975,
+        0.96875,
+        0.5375,
+        0.53125,
+        0.6125,
+        0.68125
+      ],
+      "delta_collision_ci": [
+        0.13826171875,
+        0.23046875
+      ],
+      "net_ci": [
+        -0.4742863452396728,
+        -0.29607775613757226
+      ],
+      "rollout_success": 0.5984375,
+      "fixed_and_reaches_goal": 0.029940119760479042
+    },
+    "sae_a4_late": {
+      "collision_rate": 0.84140625,
+      "fixed_rate": 0.06736526946107785,
+      "broken_rate": 0.7418300653594772,
+      "l2_to_baseline": 0.3077220618724823,
+      "jerk_ratio": 1.113958477973938,
+      "per_pair_collision_rate": [
+        1.0,
+        0.8875,
+        0.975,
+        0.9875,
+        0.45,
+        0.5125,
+        0.99375,
+        0.925
+      ],
+      "delta_collision_ci": [
+        0.265625,
+        0.37031250000000004
+      ],
+      "net_ci": [
+        -0.7721010761187496,
+        -0.5533054295102487
+      ],
+      "rollout_success": 0.6015625,
+      "fixed_and_reaches_goal": 0.05389221556886228
+    },
+    "sae_a8_early": {
+      "collision_rate": 0.84296875,
+      "fixed_rate": 0.10329341317365269,
+      "broken_rate": 0.7843137254901961,
+      "l2_to_baseline": 1.53065025806427,
+      "jerk_ratio": 1.228758692741394,
+      "per_pair_collision_rate": [
+        0.975,
+        0.84375,
+        0.9875,
+        0.95625,
+        0.75625,
+        0.59375,
+        0.86875,
+        0.7625
+      ],
+      "delta_collision_ci": [
+        0.27578125,
+        0.36720703125
+      ],
+      "net_ci": [
+        -0.7478643062033008,
+        -0.6043801814588767
+      ],
+      "rollout_success": 0.42578125,
+      "fixed_and_reaches_goal": 0.07335329341317365
+    },
+    "sae_a8_middle": {
+      "collision_rate": 0.89609375,
+      "fixed_rate": 0.02844311377245509,
+      "broken_rate": 0.8137254901960784,
+      "l2_to_baseline": 1.3207950592041016,
+      "jerk_ratio": 1.354132890701294,
+      "per_pair_collision_rate": [
+        0.88125,
+        0.95,
+        1.0,
+        1.0,
+        0.80625,
+        0.58125,
+        0.9875,
+        0.9625
+      ],
+      "delta_collision_ci": [
+        0.33046875,
+        0.4187890625
+      ],
+      "net_ci": [
+        -0.8585109341497501,
+        -0.7071340282197135
+      ],
+      "rollout_success": 0.4390625,
+      "fixed_and_reaches_goal": 0.023952095808383235
+    },
+    "sae_a8_late": {
+      "collision_rate": 0.99921875,
+      "fixed_rate": 0.0014970059880239522,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 0.9182386994361877,
+      "jerk_ratio": 1.6091547012329102,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.99375,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44062500000000004,
+        0.515625
+      ],
+      "net_ci": [
+        -1.0,
+        -0.9952522182181576
+      ],
+      "rollout_success": 0.39375,
+      "fixed_and_reaches_goal": 0.0014970059880239522
+    },
+    "sae_a16_early": {
+      "collision_rate": 0.884375,
+      "fixed_rate": 0.0748502994011976,
+      "broken_rate": 0.8398692810457516,
+      "l2_to_baseline": 1.6755832433700562,
+      "jerk_ratio": 1.2700026035308838,
+      "per_pair_collision_rate": [
+        0.99375,
+        0.8875,
+        1.0,
+        0.98125,
+        0.8625,
+        0.54375,
+        0.95625,
+        0.85
+      ],
+      "delta_collision_ci": [
+        0.31873046875,
+        0.40703124999999996
+      ],
+      "net_ci": [
+        -0.8285871729268011,
+        -0.6852989668253435
+      ],
+      "rollout_success": 0.421875,
+      "fixed_and_reaches_goal": 0.0658682634730539
+    },
+    "sae_a16_middle": {
+      "collision_rate": 0.94453125,
+      "fixed_rate": 0.03592814371257485,
+      "broken_rate": 0.923202614379085,
+      "l2_to_baseline": 1.8882557153701782,
+      "jerk_ratio": 1.478606104850769,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.89375,
+        0.6625,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.38203124999999993,
+        0.46251953125
+      ],
+      "net_ci": [
+        -0.9422707858237378,
+        -0.8177817431795938
+      ],
+      "rollout_success": 0.4078125,
+      "fixed_and_reaches_goal": 0.03592814371257485
+    },
+    "sae_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 1.6245545148849487,
+      "jerk_ratio": 2.4331836700439453,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.24453125,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_masked_a1_early": {
+      "collision_rate": 0.52265625,
+      "fixed_rate": 0.0029940119760479044,
+      "broken_rate": 0.004901960784313725,
+      "l2_to_baseline": 0.004040176514536142,
+      "jerk_ratio": 1.0002614259719849,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.45625,
+        0.6,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.00390625,
+        0.004687499999999956
+      ],
+      "net_ci": [
+        -0.00976012900624874,
+        0.007396970138994853
+      ],
+      "rollout_success": 0.6609375,
+      "fixed_and_reaches_goal": 0.0029940119760479044
+    },
+    "sae_masked_a1_middle": {
+      "collision_rate": 0.521875,
+      "fixed_rate": 0.0,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.00021395478688646108,
+      "jerk_ratio": 1.0000064373016357,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.44375,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.0,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.0
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_masked_a1_late": {
+      "collision_rate": 0.521875,
+      "fixed_rate": 0.0,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.00013834059063810855,
+      "jerk_ratio": 0.9999938607215881,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.44375,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.0,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.0
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_masked_a2_early": {
+      "collision_rate": 0.52578125,
+      "fixed_rate": 0.004491017964071856,
+      "broken_rate": 0.013071895424836602,
+      "l2_to_baseline": 0.00765045965090394,
+      "jerk_ratio": 1.0007328987121582,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.4625,
+        0.61875,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.0015624999999999112,
+        0.009375000000000022
+      ],
+      "net_ci": [
+        -0.01960831274293063,
+        0.0018514677131372722
+      ],
+      "rollout_success": 0.66171875,
+      "fixed_and_reaches_goal": 0.004491017964071856
+    },
+    "sae_masked_a2_middle": {
+      "collision_rate": 0.52265625,
+      "fixed_rate": 0.0,
+      "broken_rate": 0.0016339869281045752,
+      "l2_to_baseline": 0.00034364446764811873,
+      "jerk_ratio": 1.0000040531158447,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.45,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.0,
+        0.002343750000000089
+      ],
+      "net_ci": [
+        -0.005059449927667115,
+        0.0
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_masked_a2_late": {
+      "collision_rate": 0.521875,
+      "fixed_rate": 0.0,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.00017466957797296345,
+      "jerk_ratio": 0.9999943375587463,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.44375,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.0,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.0
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_masked_a4_early": {
+      "collision_rate": 0.5296875,
+      "fixed_rate": 0.010479041916167664,
+      "broken_rate": 0.027777777777777776,
+      "l2_to_baseline": 0.017623968422412872,
+      "jerk_ratio": 1.0016870498657227,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.475,
+        0.6375,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.002343749999999978,
+        0.014062499999999978
+      ],
+      "net_ci": [
+        -0.0304621846106134,
+        -0.0061832618142249945
+      ],
+      "rollout_success": 0.6640625,
+      "fixed_and_reaches_goal": 0.0074850299401197605
+    },
+    "sae_masked_a4_middle": {
+      "collision_rate": 0.51875,
+      "fixed_rate": 0.005988023952095809,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.0007770837983116508,
+      "jerk_ratio": 1.0001018047332764,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.43125,
+        0.59375,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.0078125,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.014451389876446131
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.004491017964071856
+    },
+    "sae_masked_a4_late": {
+      "collision_rate": 0.52109375,
+      "fixed_rate": 0.0014970059880239522,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.00026071208412759006,
+      "jerk_ratio": 0.9999764561653137,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.4375,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.0023437500000000333,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.0047247826249207
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0014970059880239522
+    },
+    "sae_masked_a8_early": {
+      "collision_rate": 0.53984375,
+      "fixed_rate": 0.014970059880239521,
+      "broken_rate": 0.05392156862745098,
+      "l2_to_baseline": 0.03450639173388481,
+      "jerk_ratio": 1.0007390975952148,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.54375,
+        0.65,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.00623046874999998,
+        0.030488281250000027
+      ],
+      "net_ci": [
+        -0.06494281057302968,
+        -0.014405836817362069
+      ],
+      "rollout_success": 0.6703125,
+      "fixed_and_reaches_goal": 0.014970059880239521
+    },
+    "sae_masked_a8_middle": {
+      "collision_rate": 0.5234375,
+      "fixed_rate": 0.005988023952095809,
+      "broken_rate": 0.00980392156862745,
+      "l2_to_baseline": 0.0018848535837605596,
+      "jerk_ratio": 1.0003750324249268,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.45625,
+        0.60625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.00390625,
+        0.006249999999999978
+      ],
+      "net_ci": [
+        -0.013796211851682522,
+        0.0064379872485502854
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.004491017964071856
+    },
+    "sae_masked_a8_late": {
+      "collision_rate": 0.5203125,
+      "fixed_rate": 0.0029940119760479044,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.00045749073615297675,
+      "jerk_ratio": 0.9999502897262573,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.4375,
+        0.6,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.00390625,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.007704457474937701
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0029940119760479044
+    },
+    "sae_masked_a16_early": {
+      "collision_rate": 0.55546875,
+      "fixed_rate": 0.014970059880239521,
+      "broken_rate": 0.08660130718954248,
+      "l2_to_baseline": 0.0536440834403038,
+      "jerk_ratio": 1.0012105703353882,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.5875,
+        0.73125,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.017187500000000022,
+        0.050000000000000044
+      ],
+      "net_ci": [
+        -0.1086392046974415,
+        -0.038459221079641843
+      ],
+      "rollout_success": 0.67109375,
+      "fixed_and_reaches_goal": 0.011976047904191617
+    },
+    "sae_masked_a16_middle": {
+      "collision_rate": 0.528125,
+      "fixed_rate": 0.008982035928143712,
+      "broken_rate": 0.02287581699346405,
+      "l2_to_baseline": 0.00437855813652277,
+      "jerk_ratio": 1.0005438327789307,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.475,
+        0.625,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.0,
+        0.012499999999999956
+      ],
+      "net_ci": [
+        -0.02650346511838795,
+        -0.001701956933252629
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.005988023952095809
+    },
+    "sae_masked_a16_late": {
+      "collision_rate": 0.51953125,
+      "fixed_rate": 0.004491017964071856,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.0009382095886394382,
+      "jerk_ratio": 0.9999392628669739,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.5125,
+        0.43125,
+        0.6,
+        0.4125,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.005468750000000022,
+        0.0
+      ],
+      "net_ci": [
+        0.0,
+        0.010325247421060899
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.0029940119760479044
+    },
+    "sae_neg_fail_a1_early": {
+      "collision_rate": 0.54765625,
+      "fixed_rate": 0.1407185628742515,
+      "broken_rate": 0.20751633986928106,
+      "l2_to_baseline": 0.2508809268474579,
+      "jerk_ratio": 0.9960960745811462,
+      "per_pair_collision_rate": [
+        0.6125,
+        0.475,
+        0.56875,
+        0.69375,
+        0.41875,
+        0.5375,
+        0.625,
+        0.45
+      ],
+      "delta_collision_ci": [
+        -0.00158203125000002,
+        0.05312499999999998
+      ],
+      "net_ci": [
+        -0.11747076532684465,
+        -0.015269188816962794
+      ],
+      "rollout_success": 0.6578125,
+      "fixed_and_reaches_goal": 0.11377245508982035
+    },
+    "sae_neg_fail_a1_middle": {
+      "collision_rate": 0.5265625,
+      "fixed_rate": 0.029940119760479042,
+      "broken_rate": 0.042483660130718956,
+      "l2_to_baseline": 0.06470977514982224,
+      "jerk_ratio": 1.0005083084106445,
+      "per_pair_collision_rate": [
+        0.63125,
+        0.50625,
+        0.44375,
+        0.6,
+        0.40625,
+        0.525,
+        0.5125,
+        0.5875
+      ],
+      "delta_collision_ci": [
+        -0.006249999999999978,
+        0.016406249999999956
+      ],
+      "net_ci": [
+        -0.03571620398380541,
+        0.00884753848748286
+      ],
+      "rollout_success": 0.64765625,
+      "fixed_and_reaches_goal": 0.017964071856287425
+    },
+    "sae_neg_fail_a1_late": {
+      "collision_rate": 0.4421875,
+      "fixed_rate": 0.26047904191616766,
+      "broken_rate": 0.11764705882352941,
+      "l2_to_baseline": 0.17779302597045898,
+      "jerk_ratio": 1.0171195268630981,
+      "per_pair_collision_rate": [
+        0.5875,
+        0.50625,
+        0.2875,
+        0.3625,
+        0.33125,
+        0.54375,
+        0.33125,
+        0.5875
+      ],
+      "delta_collision_ci": [
+        -0.11328125,
+        -0.044511718749999984
+      ],
+      "net_ci": [
+        0.07894892543366343,
+        0.20329969359374045
+      ],
+      "rollout_success": 0.64296875,
+      "fixed_and_reaches_goal": 0.16766467065868262
+    },
+    "sae_neg_fail_a2_early": {
+      "collision_rate": 0.58828125,
+      "fixed_rate": 0.19461077844311378,
+      "broken_rate": 0.35130718954248363,
+      "l2_to_baseline": 0.4136873185634613,
+      "jerk_ratio": 1.0014152526855469,
+      "per_pair_collision_rate": [
+        0.625,
+        0.45,
+        0.66875,
+        0.775,
+        0.5,
+        0.51875,
+        0.7375,
+        0.43125
+      ],
+      "delta_collision_ci": [
+        0.02419921874999996,
+        0.11095703125
+      ],
+      "net_ci": [
+        -0.2405123701209214,
+        -0.07435144048607846
+      ],
+      "rollout_success": 0.6421875,
+      "fixed_and_reaches_goal": 0.1601796407185629
+    },
+    "sae_neg_fail_a2_middle": {
+      "collision_rate": 0.53828125,
+      "fixed_rate": 0.04640718562874251,
+      "broken_rate": 0.08496732026143791,
+      "l2_to_baseline": 0.1311958134174347,
+      "jerk_ratio": 1.0046586990356445,
+      "per_pair_collision_rate": [
+        0.65625,
+        0.5,
+        0.4625,
+        0.6,
+        0.3875,
+        0.6,
+        0.50625,
+        0.59375
+      ],
+      "delta_collision_ci": [
+        -0.0015625000000000222,
+        0.03515625
+      ],
+      "net_ci": [
+        -0.0768225937911702,
+        -0.0027989315173805717
+      ],
+      "rollout_success": 0.64296875,
+      "fixed_and_reaches_goal": 0.029940119760479042
+    },
+    "sae_neg_fail_a2_late": {
+      "collision_rate": 0.51953125,
+      "fixed_rate": 0.3143712574850299,
+      "broken_rate": 0.3382352941176471,
+      "l2_to_baseline": 0.4028126895427704,
+      "jerk_ratio": 1.075394630432129,
+      "per_pair_collision_rate": [
+        0.58125,
+        0.625,
+        0.3,
+        0.2375,
+        0.71875,
+        0.7375,
+        0.26875,
+        0.6875
+      ],
+      "delta_collision_ci": [
+        -0.06255859375000004,
+        0.06093749999999998
+      ],
+      "net_ci": [
+        -0.13261031998639022,
+        0.07685435547787513
+      ],
+      "rollout_success": 0.60234375,
+      "fixed_and_reaches_goal": 0.19161676646706588
+    },
+    "sae_neg_fail_a4_early": {
+      "collision_rate": 0.67734375,
+      "fixed_rate": 0.2245508982035928,
+      "broken_rate": 0.5702614379084967,
+      "l2_to_baseline": 0.7035248875617981,
+      "jerk_ratio": 1.041995882987976,
+      "per_pair_collision_rate": [
+        0.73125,
+        0.6375,
+        0.80625,
+        0.83125,
+        0.55625,
+        0.68125,
+        0.79375,
+        0.38125
+      ],
+      "delta_collision_ci": [
+        0.10466796874999994,
+        0.21017578124999997
+      ],
+      "net_ci": [
+        -0.4340255852761815,
+        -0.24771255640223053
+      ],
+      "rollout_success": 0.596875,
+      "fixed_and_reaches_goal": 0.17065868263473055
+    },
+    "sae_neg_fail_a4_middle": {
+      "collision_rate": 0.5921875,
+      "fixed_rate": 0.07035928143712575,
+      "broken_rate": 0.2238562091503268,
+      "l2_to_baseline": 0.298518568277359,
+      "jerk_ratio": 1.0397305488586426,
+      "per_pair_collision_rate": [
+        0.7,
+        0.55625,
+        0.45625,
+        0.6125,
+        0.53125,
+        0.70625,
+        0.5125,
+        0.6625
+      ],
+      "delta_collision_ci": [
+        0.046093750000000044,
+        0.09999999999999998
+      ],
+      "net_ci": [
+        -0.20708511847921532,
+        -0.10495831190337408
+      ],
+      "rollout_success": 0.59375,
+      "fixed_and_reaches_goal": 0.04341317365269461
+    },
+    "sae_neg_fail_a4_late": {
+      "collision_rate": 0.8609375,
+      "fixed_rate": 0.1122754491017964,
+      "broken_rate": 0.8316993464052288,
+      "l2_to_baseline": 1.224592924118042,
+      "jerk_ratio": 1.3606010675430298,
+      "per_pair_collision_rate": [
+        0.91875,
+        1.0,
+        0.8625,
+        0.65625,
+        1.0,
+        0.99375,
+        0.49375,
+        0.9625
+      ],
+      "delta_collision_ci": [
+        0.27734375,
+        0.39923828125000005
+      ],
+      "net_ci": [
+        -0.8048832475702855,
+        -0.6166356399951857
+      ],
+      "rollout_success": 0.3640625,
+      "fixed_and_reaches_goal": 0.05688622754491018
+    },
+    "sae_neg_fail_a8_early": {
+      "collision_rate": 0.80546875,
+      "fixed_rate": 0.12874251497005987,
+      "broken_rate": 0.7336601307189542,
+      "l2_to_baseline": 1.0255101919174194,
+      "jerk_ratio": 1.1507686376571655,
+      "per_pair_collision_rate": [
+        0.8875,
+        0.79375,
+        0.86875,
+        0.75,
+        0.7875,
+        0.78125,
+        0.8625,
+        0.7125
+      ],
+      "delta_collision_ci": [
+        0.24296874999999996,
+        0.32423828125000004
+      ],
+      "net_ci": [
+        -0.6515376570999624,
+        -0.5574292278080972
+      ],
+      "rollout_success": 0.484375,
+      "fixed_and_reaches_goal": 0.09431137724550898
+    },
+    "sae_neg_fail_a8_middle": {
+      "collision_rate": 0.7421875,
+      "fixed_rate": 0.0658682634730539,
+      "broken_rate": 0.5326797385620915,
+      "l2_to_baseline": 0.8102496266365051,
+      "jerk_ratio": 1.1632721424102783,
+      "per_pair_collision_rate": [
+        0.94375,
+        0.8625,
+        0.525,
+        0.63125,
+        0.775,
+        0.93125,
+        0.525,
+        0.74375
+      ],
+      "delta_collision_ci": [
+        0.17109375000000004,
+        0.26796875
+      ],
+      "net_ci": [
+        -0.5573901881659148,
+        -0.3793306996631434
+      ],
+      "rollout_success": 0.41484375,
+      "fixed_and_reaches_goal": 0.03143712574850299
+    },
+    "sae_neg_fail_a8_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 3.0016250610351562,
+      "jerk_ratio": 1.8371977806091309,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.2484375,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "sae_neg_fail_a16_early": {
+      "collision_rate": 0.80078125,
+      "fixed_rate": 0.1497005988023952,
+      "broken_rate": 0.7467320261437909,
+      "l2_to_baseline": 1.1946804523468018,
+      "jerk_ratio": 1.1647640466690063,
+      "per_pair_collision_rate": [
+        0.95625,
+        0.75625,
+        0.85,
+        0.775,
+        0.69375,
+        0.70625,
+        0.89375,
+        0.775
+      ],
+      "delta_collision_ci": [
+        0.23359375000000004,
+        0.32109374999999996
+      ],
+      "net_ci": [
+        -0.6539930463670206,
+        -0.5299802680685377
+      ],
+      "rollout_success": 0.4609375,
+      "fixed_and_reaches_goal": 0.1092814371257485
+    },
+    "sae_neg_fail_a16_middle": {
+      "collision_rate": 0.89375,
+      "fixed_rate": 0.059880239520958084,
+      "broken_rate": 0.8431372549019608,
+      "l2_to_baseline": 1.5659774541854858,
+      "jerk_ratio": 1.2890599966049194,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        0.85,
+        0.63125,
+        0.95625,
+        0.99375,
+        0.8625,
+        0.85625
+      ],
+      "delta_collision_ci": [
+        0.32185546875000004,
+        0.42265624999999996
+      ],
+      "net_ci": [
+        -0.8453580482640783,
+        -0.7115281048470816
+      ],
+      "rollout_success": 0.28515625,
+      "fixed_and_reaches_goal": 0.04341317365269461
+    },
+    "sae_neg_fail_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 4.034877300262451,
+      "jerk_ratio": 2.170313596725464,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.14296875,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "random_a1_early": {
+      "collision_rate": 0.51484375,
+      "fixed_rate": 0.1437125748502994,
+      "broken_rate": 0.14215686274509803,
+      "l2_to_baseline": 0.20286093652248383,
+      "jerk_ratio": 0.99956876039505,
+      "per_pair_collision_rate": [
+        0.6625,
+        0.525,
+        0.475,
+        0.575,
+        0.375,
+        0.48125,
+        0.4625,
+        0.5625
+      ],
+      "delta_collision_ci": [
+        -0.029687499999999978,
+        0.013281250000000022
+      ],
+      "net_ci": [
+        -0.03916367205440004,
+        0.04367176413470006
+      ],
+      "rollout_success": 0.65703125,
+      "fixed_and_reaches_goal": 0.09131736526946108
+    },
+    "random_a1_middle": {
+      "collision_rate": 0.51171875,
+      "fixed_rate": 0.05089820359281437,
+      "broken_rate": 0.03431372549019608,
+      "l2_to_baseline": 0.04184043034911156,
+      "jerk_ratio": 0.9996451139450073,
+      "per_pair_collision_rate": [
+        0.60625,
+        0.525,
+        0.41875,
+        0.58125,
+        0.38125,
+        0.5,
+        0.5125,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        -0.021093750000000022,
+        -0.0007812499999999556
+      ],
+      "net_ci": [
+        -0.001969802143699281,
+        0.037452291361622994
+      ],
+      "rollout_success": 0.6609375,
+      "fixed_and_reaches_goal": 0.029940119760479042
+    },
+    "random_a1_late": {
+      "collision_rate": 0.51640625,
+      "fixed_rate": 0.07634730538922156,
+      "broken_rate": 0.0718954248366013,
+      "l2_to_baseline": 0.06601714342832565,
+      "jerk_ratio": 1.0044418573379517,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.50625,
+        0.49375,
+        0.6125,
+        0.35,
+        0.49375,
+        0.53125,
+        0.525
+      ],
+      "delta_collision_ci": [
+        -0.021874999999999978,
+        0.009374999999999915
+      ],
+      "net_ci": [
+        -0.02331463536408862,
+        0.03796260218553531
+      ],
+      "rollout_success": 0.66328125,
+      "fixed_and_reaches_goal": 0.04491017964071856
+    },
+    "random_a2_early": {
+      "collision_rate": 0.525,
+      "fixed_rate": 0.22005988023952097,
+      "broken_rate": 0.24673202614379086,
+      "l2_to_baseline": 0.371794730424881,
+      "jerk_ratio": 1.0115909576416016,
+      "per_pair_collision_rate": [
+        0.675,
+        0.5875,
+        0.53125,
+        0.58125,
+        0.34375,
+        0.46875,
+        0.44375,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        -0.02658203125000004,
+        0.02812499999999996
+      ],
+      "net_ci": [
+        -0.07590830190586924,
+        0.02645355202839479
+      ],
+      "rollout_success": 0.64921875,
+      "fixed_and_reaches_goal": 0.13922155688622753
+    },
+    "random_a2_middle": {
+      "collision_rate": 0.50546875,
+      "fixed_rate": 0.09431137724550898,
+      "broken_rate": 0.06862745098039216,
+      "l2_to_baseline": 0.08457561582326889,
+      "jerk_ratio": 1.0008652210235596,
+      "per_pair_collision_rate": [
+        0.6,
+        0.53125,
+        0.39375,
+        0.575,
+        0.38125,
+        0.53125,
+        0.475,
+        0.55625
+      ],
+      "delta_collision_ci": [
+        -0.03048828125000004,
+        -0.002343750000000032
+      ],
+      "net_ci": [
+        -0.0014869439151181491,
+        0.05374923641893016
+      ],
+      "rollout_success": 0.6640625,
+      "fixed_and_reaches_goal": 0.058383233532934134
+    },
+    "random_a2_late": {
+      "collision_rate": 0.52890625,
+      "fixed_rate": 0.12874251497005987,
+      "broken_rate": 0.15522875816993464,
+      "l2_to_baseline": 0.1388232409954071,
+      "jerk_ratio": 1.021365761756897,
+      "per_pair_collision_rate": [
+        0.75625,
+        0.5125,
+        0.5375,
+        0.6,
+        0.34375,
+        0.55,
+        0.5125,
+        0.41875
+      ],
+      "delta_collision_ci": [
+        -0.0234375,
+        0.03517578124999998
+      ],
+      "net_ci": [
+        -0.08247131087751919,
+        0.033845959407756386
+      ],
+      "rollout_success": 0.6640625,
+      "fixed_and_reaches_goal": 0.08383233532934131
+    },
+    "random_a4_early": {
+      "collision_rate": 0.578125,
+      "fixed_rate": 0.24550898203592814,
+      "broken_rate": 0.38562091503267976,
+      "l2_to_baseline": 0.6571191549301147,
+      "jerk_ratio": 1.050879955291748,
+      "per_pair_collision_rate": [
+        0.75,
+        0.55,
+        0.575,
+        0.7125,
+        0.4375,
+        0.46875,
+        0.55,
+        0.58125
+      ],
+      "delta_collision_ci": [
+        0.020312499999999956,
+        0.08984375
+      ],
+      "net_ci": [
+        -0.19988587209739248,
+        -0.07444805342901482
+      ],
+      "rollout_success": 0.634375,
+      "fixed_and_reaches_goal": 0.1631736526946108
+    },
+    "random_a4_middle": {
+      "collision_rate": 0.5046875,
+      "fixed_rate": 0.1661676646706587,
+      "broken_rate": 0.1454248366013072,
+      "l2_to_baseline": 0.17099711298942566,
+      "jerk_ratio": 1.013994812965393,
+      "per_pair_collision_rate": [
+        0.60625,
+        0.5375,
+        0.38125,
+        0.53125,
+        0.4,
+        0.55625,
+        0.48125,
+        0.54375
+      ],
+      "delta_collision_ci": [
+        -0.039843749999999956,
+        0.004707031250000046
+      ],
+      "net_ci": [
+        -0.019089623421743022,
+        0.06240514955925827
+      ],
+      "rollout_success": 0.66171875,
+      "fixed_and_reaches_goal": 0.10329341317365269
+    },
+    "random_a4_late": {
+      "collision_rate": 0.5890625,
+      "fixed_rate": 0.22305389221556887,
+      "broken_rate": 0.3839869281045752,
+      "l2_to_baseline": 0.3322795033454895,
+      "jerk_ratio": 1.1024723052978516,
+      "per_pair_collision_rate": [
+        0.95625,
+        0.475,
+        0.6,
+        0.51875,
+        0.49375,
+        0.71875,
+        0.7,
+        0.25
+      ],
+      "delta_collision_ci": [
+        0.005468750000000022,
+        0.12421874999999999
+      ],
+      "net_ci": [
+        -0.2741002493942035,
+        -0.04487908461090248
+      ],
+      "rollout_success": 0.64375,
+      "fixed_and_reaches_goal": 0.18862275449101795
+    },
+    "random_a8_early": {
+      "collision_rate": 0.7796875,
+      "fixed_rate": 0.15119760479041916,
+      "broken_rate": 0.704248366013072,
+      "l2_to_baseline": 1.17299222946167,
+      "jerk_ratio": 1.159314751625061,
+      "per_pair_collision_rate": [
+        0.88125,
+        0.625,
+        0.875,
+        0.975,
+        0.56875,
+        0.71875,
+        0.93125,
+        0.6625
+      ],
+      "delta_collision_ci": [
+        0.21171874999999996,
+        0.3046875
+      ],
+      "net_ci": [
+        -0.6277812820413227,
+        -0.47061765742915374
+      ],
+      "rollout_success": 0.62265625,
+      "fixed_and_reaches_goal": 0.12125748502994012
+    },
+    "random_a8_middle": {
+      "collision_rate": 0.6671875,
+      "fixed_rate": 0.15269461077844312,
+      "broken_rate": 0.47058823529411764,
+      "l2_to_baseline": 0.46589672565460205,
+      "jerk_ratio": 1.1067140102386475,
+      "per_pair_collision_rate": [
+        0.74375,
+        0.64375,
+        0.6375,
+        0.6875,
+        0.7,
+        0.69375,
+        0.625,
+        0.60625
+      ],
+      "delta_collision_ci": [
+        0.109375,
+        0.18046874999999996
+      ],
+      "net_ci": [
+        -0.37356330122194353,
+        -0.2562124026737904
+      ],
+      "rollout_success": 0.64765625,
+      "fixed_and_reaches_goal": 0.11077844311377245
+    },
+    "random_a8_late": {
+      "collision_rate": 0.92109375,
+      "fixed_rate": 0.09281437125748503,
+      "broken_rate": 0.9362745098039216,
+      "l2_to_baseline": 1.3829267024993896,
+      "jerk_ratio": 1.5668352842330933,
+      "per_pair_collision_rate": [
+        1.0,
+        0.75625,
+        1.0,
+        1.0,
+        0.88125,
+        0.9875,
+        1.0,
+        0.74375
+      ],
+      "delta_collision_ci": [
+        0.3460937500000001,
+        0.44767578125
+      ],
+      "net_ci": [
+        -0.9035310001097214,
+        -0.774312675970003
+      ],
+      "rollout_success": 0.62734375,
+      "fixed_and_reaches_goal": 0.09131736526946108
+    },
+    "random_a16_early": {
+      "collision_rate": 0.83359375,
+      "fixed_rate": 0.1377245508982036,
+      "broken_rate": 0.8022875816993464,
+      "l2_to_baseline": 1.440492868423462,
+      "jerk_ratio": 1.2202908992767334,
+      "per_pair_collision_rate": [
+        0.99375,
+        0.7125,
+        0.9,
+        0.95,
+        0.55625,
+        0.825,
+        0.95,
+        0.78125
+      ],
+      "delta_collision_ci": [
+        0.26873046874999995,
+        0.35552734374999995
+      ],
+      "net_ci": [
+        -0.7395759697805416,
+        -0.5818078179309779
+      ],
+      "rollout_success": 0.5375,
+      "fixed_and_reaches_goal": 0.1092814371257485
+    },
+    "random_a16_middle": {
+      "collision_rate": 0.86484375,
+      "fixed_rate": 0.09431137724550898,
+      "broken_rate": 0.8202614379084967,
+      "l2_to_baseline": 0.9038916230201721,
+      "jerk_ratio": 1.2509443759918213,
+      "per_pair_collision_rate": [
+        0.96875,
+        0.78125,
+        0.81875,
+        0.91875,
+        0.8625,
+        0.975,
+        0.75,
+        0.84375
+      ],
+      "delta_collision_ci": [
+        0.29998046874999995,
+        0.38671875
+      ],
+      "net_ci": [
+        -0.7730538015138197,
+        -0.6746074574520506
+      ],
+      "rollout_success": 0.565625,
+      "fixed_and_reaches_goal": 0.059880239520958084
+    },
+    "random_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 2.1020116806030273,
+      "jerk_ratio": 2.1252830028533936,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.2609375,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "raw_direction_a1_early": {
+      "collision_rate": 0.53046875,
+      "fixed_rate": 0.11826347305389222,
+      "broken_rate": 0.14705882352941177,
+      "l2_to_baseline": 0.20691290497779846,
+      "jerk_ratio": 0.9984656572341919,
+      "per_pair_collision_rate": [
+        0.65625,
+        0.46875,
+        0.475,
+        0.65,
+        0.38125,
+        0.525,
+        0.56875,
+        0.51875
+      ],
+      "delta_collision_ci": [
+        -0.012499999999999956,
+        0.02890624999999991
+      ],
+      "net_ci": [
+        -0.06754763424827667,
+        0.012754159726978884
+      ],
+      "rollout_success": 0.6484375,
+      "fixed_and_reaches_goal": 0.08682634730538923
+    },
+    "raw_direction_a1_middle": {
+      "collision_rate": 0.51953125,
+      "fixed_rate": 0.023952095808383235,
+      "broken_rate": 0.021241830065359478,
+      "l2_to_baseline": 0.03706566244363785,
+      "jerk_ratio": 0.9991057515144348,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.4875,
+        0.44375,
+        0.6,
+        0.40625,
+        0.49375,
+        0.5125,
+        0.59375
+      ],
+      "delta_collision_ci": [
+        -0.012499999999999956,
+        0.007031249999999933
+      ],
+      "net_ci": [
+        -0.01492584342116833,
+        0.022453127536519124
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.014970059880239521
+    },
+    "raw_direction_a1_late": {
+      "collision_rate": 0.44765625,
+      "fixed_rate": 0.25449101796407186,
+      "broken_rate": 0.12254901960784313,
+      "l2_to_baseline": 0.12923318147659302,
+      "jerk_ratio": 1.006235122680664,
+      "per_pair_collision_rate": [
+        0.725,
+        0.45625,
+        0.2875,
+        0.39375,
+        0.2875,
+        0.50625,
+        0.34375,
+        0.58125
+      ],
+      "delta_collision_ci": [
+        -0.10861328125000004,
+        -0.042187500000000044
+      ],
+      "net_ci": [
+        0.06797173086341718,
+        0.1995484447428325
+      ],
+      "rollout_success": 0.6578125,
+      "fixed_and_reaches_goal": 0.17664670658682635
+    },
+    "raw_direction_a2_early": {
+      "collision_rate": 0.52578125,
+      "fixed_rate": 0.21107784431137724,
+      "broken_rate": 0.238562091503268,
+      "l2_to_baseline": 0.3581189811229706,
+      "jerk_ratio": 0.9965566396713257,
+      "per_pair_collision_rate": [
+        0.64375,
+        0.48125,
+        0.50625,
+        0.65625,
+        0.4375,
+        0.3625,
+        0.6625,
+        0.45625
+      ],
+      "delta_collision_ci": [
+        -0.02812499999999996,
+        0.037519531250000064
+      ],
+      "net_ci": [
+        -0.08893486048547103,
+        0.03163293251899676
+      ],
+      "rollout_success": 0.63984375,
+      "fixed_and_reaches_goal": 0.16467065868263472
+    },
+    "raw_direction_a2_middle": {
+      "collision_rate": 0.52421875,
+      "fixed_rate": 0.04341317365269461,
+      "broken_rate": 0.05228758169934641,
+      "l2_to_baseline": 0.08921746909618378,
+      "jerk_ratio": 1.0006452798843384,
+      "per_pair_collision_rate": [
+        0.63125,
+        0.50625,
+        0.45,
+        0.59375,
+        0.4125,
+        0.50625,
+        0.5,
+        0.59375
+      ],
+      "delta_collision_ci": [
+        -0.007832031250000052,
+        0.013300781250000003
+      ],
+      "net_ci": [
+        -0.031127899311572782,
+        0.013321483333496108
+      ],
+      "rollout_success": 0.65234375,
+      "fixed_and_reaches_goal": 0.03143712574850299
+    },
+    "raw_direction_a2_late": {
+      "collision_rate": 0.51328125,
+      "fixed_rate": 0.3188622754491018,
+      "broken_rate": 0.3300653594771242,
+      "l2_to_baseline": 0.28092142939567566,
+      "jerk_ratio": 1.0413908958435059,
+      "per_pair_collision_rate": [
+        0.91875,
+        0.5125,
+        0.25625,
+        0.23125,
+        0.48125,
+        0.63125,
+        0.41875,
+        0.65625
+      ],
+      "delta_collision_ci": [
+        -0.06566406250000004,
+        0.04531249999999998
+      ],
+      "net_ci": [
+        -0.12148540138418139,
+        0.09244700244517111
+      ],
+      "rollout_success": 0.6390625,
+      "fixed_and_reaches_goal": 0.22604790419161677
+    },
+    "raw_direction_a4_early": {
+      "collision_rate": 0.5703125,
+      "fixed_rate": 0.2559880239520958,
+      "broken_rate": 0.380718954248366,
+      "l2_to_baseline": 0.6518164277076721,
+      "jerk_ratio": 1.0131012201309204,
+      "per_pair_collision_rate": [
+        0.725,
+        0.50625,
+        0.6,
+        0.68125,
+        0.54375,
+        0.38125,
+        0.71875,
+        0.40625
+      ],
+      "delta_collision_ci": [
+        0.003886718750000002,
+        0.09453124999999996
+      ],
+      "net_ci": [
+        -0.19839994489587917,
+        -0.04677644816049357
+      ],
+      "rollout_success": 0.6015625,
+      "fixed_and_reaches_goal": 0.20508982035928144
+    },
+    "raw_direction_a4_middle": {
+      "collision_rate": 0.528125,
+      "fixed_rate": 0.07335329341317365,
+      "broken_rate": 0.09313725490196079,
+      "l2_to_baseline": 0.1816066950559616,
+      "jerk_ratio": 1.0121990442276,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.46875,
+        0.4375,
+        0.5875,
+        0.40625,
+        0.56875,
+        0.5125,
+        0.625
+      ],
+      "delta_collision_ci": [
+        -0.01171875,
+        0.025000000000000022
+      ],
+      "net_ci": [
+        -0.05513145416955959,
+        0.014193699949185845
+      ],
+      "rollout_success": 0.63359375,
+      "fixed_and_reaches_goal": 0.05239520958083832
+    },
+    "raw_direction_a4_late": {
+      "collision_rate": 0.73203125,
+      "fixed_rate": 0.2410179640718563,
+      "broken_rate": 0.7026143790849673,
+      "l2_to_baseline": 0.6964744329452515,
+      "jerk_ratio": 1.1849825382232666,
+      "per_pair_collision_rate": [
+        1.0,
+        0.93125,
+        0.29375,
+        0.2,
+        0.99375,
+        0.9,
+        0.7125,
+        0.825
+      ],
+      "delta_collision_ci": [
+        0.12888671875,
+        0.29376953125000005
+      ],
+      "net_ci": [
+        -0.6060416088091535,
+        -0.31955475646676423
+      ],
+      "rollout_success": 0.51875,
+      "fixed_and_reaches_goal": 0.1601796407185629
+    },
+    "raw_direction_a8_early": {
+      "collision_rate": 0.66640625,
+      "fixed_rate": 0.26047904191616766,
+      "broken_rate": 0.5866013071895425,
+      "l2_to_baseline": 1.1031813621520996,
+      "jerk_ratio": 1.1013232469558716,
+      "per_pair_collision_rate": [
+        0.88125,
+        0.6875,
+        0.6875,
+        0.69375,
+        0.74375,
+        0.5375,
+        0.71875,
+        0.38125
+      ],
+      "delta_collision_ci": [
+        0.09296875000000004,
+        0.19765624999999998
+      ],
+      "net_ci": [
+        -0.40578068750418944,
+        -0.23919058261855466
+      ],
+      "rollout_success": 0.47421875,
+      "fixed_and_reaches_goal": 0.17964071856287425
+    },
+    "raw_direction_a8_middle": {
+      "collision_rate": 0.62109375,
+      "fixed_rate": 0.10179640718562874,
+      "broken_rate": 0.31862745098039214,
+      "l2_to_baseline": 0.46566352248191833,
+      "jerk_ratio": 1.0863288640975952,
+      "per_pair_collision_rate": [
+        0.7,
+        0.675,
+        0.45625,
+        0.58125,
+        0.65625,
+        0.66875,
+        0.5125,
+        0.71875
+      ],
+      "delta_collision_ci": [
+        0.06794921874999992,
+        0.13437500000000002
+      ],
+      "net_ci": [
+        -0.2821944844768899,
+        -0.15863605736109931
+      ],
+      "rollout_success": 0.5375,
+      "fixed_and_reaches_goal": 0.061377245508982034
+    },
+    "raw_direction_a8_late": {
+      "collision_rate": 0.99765625,
+      "fixed_rate": 0.004491017964071856,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 1.4670181274414062,
+      "jerk_ratio": 1.5729659795761108,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        0.98125,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.43671875000000004,
+        0.5140820312500001
+      ],
+      "net_ci": [
+        -1.0,
+        -0.989913180799348
+      ],
+      "rollout_success": 0.28828125,
+      "fixed_and_reaches_goal": 0.004491017964071856
+    },
+    "raw_direction_a16_early": {
+      "collision_rate": 0.8703125,
+      "fixed_rate": 0.1122754491017964,
+      "broken_rate": 0.8513071895424836,
+      "l2_to_baseline": 1.4339783191680908,
+      "jerk_ratio": 1.2023468017578125,
+      "per_pair_collision_rate": [
+        0.975,
+        0.85,
+        0.9,
+        0.76875,
+        0.7625,
+        0.85625,
+        0.90625,
+        0.94375
+      ],
+      "delta_collision_ci": [
+        0.31015625,
+        0.38283203125
+      ],
+      "net_ci": [
+        -0.7837155894467387,
+        -0.6889512215253097
+      ],
+      "rollout_success": 0.3421875,
+      "fixed_and_reaches_goal": 0.07634730538922156
+    },
+    "raw_direction_a16_middle": {
+      "collision_rate": 0.7828125,
+      "fixed_rate": 0.10329341317365269,
+      "broken_rate": 0.6584967320261438,
+      "l2_to_baseline": 1.0651195049285889,
+      "jerk_ratio": 1.2328577041625977,
+      "per_pair_collision_rate": [
+        0.9375,
+        0.975,
+        0.425,
+        0.5875,
+        0.9,
+        0.7875,
+        0.75625,
+        0.89375
+      ],
+      "delta_collision_ci": [
+        0.20859375000000002,
+        0.3125
+      ],
+      "net_ci": [
+        -0.6485118910262232,
+        -0.46461852031844475
+      ],
+      "rollout_success": 0.3859375,
+      "fixed_and_reaches_goal": 0.05389221556886228
+    },
+    "raw_direction_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 2.1303114891052246,
+      "jerk_ratio": 1.9774575233459473,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.25,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "probe_sae_a1_early": {
+      "collision_rate": 0.5296875,
+      "fixed_rate": 0.08532934131736528,
+      "broken_rate": 0.10947712418300654,
+      "l2_to_baseline": 0.14827948808670044,
+      "jerk_ratio": 1.0036836862564087,
+      "per_pair_collision_rate": [
+        0.65625,
+        0.525,
+        0.5,
+        0.56875,
+        0.36875,
+        0.5125,
+        0.5125,
+        0.59375
+      ],
+      "delta_collision_ci": [
+        -0.009374999999999968,
+        0.024218750000000067
+      ],
+      "net_ci": [
+        -0.05772344517150087,
+        0.011919687523580972
+      ],
+      "rollout_success": 0.65625,
+      "fixed_and_reaches_goal": 0.06736526946107785
+    },
+    "probe_sae_a1_middle": {
+      "collision_rate": 0.52890625,
+      "fixed_rate": 0.01347305389221557,
+      "broken_rate": 0.029411764705882353,
+      "l2_to_baseline": 0.02027379907667637,
+      "jerk_ratio": 1.0001903772354126,
+      "per_pair_collision_rate": [
+        0.65625,
+        0.5125,
+        0.45,
+        0.6125,
+        0.41875,
+        0.5,
+        0.525,
+        0.55625
+      ],
+      "delta_collision_ci": [
+        -0.0007812500000000666,
+        0.015625
+      ],
+      "net_ci": [
+        -0.033442646001441804,
+        0.0002466697920158981
+      ],
+      "rollout_success": 0.6625,
+      "fixed_and_reaches_goal": 0.0074850299401197605
+    },
+    "probe_sae_a1_late": {
+      "collision_rate": 0.65625,
+      "fixed_rate": 0.07035928143712575,
+      "broken_rate": 0.35784313725490197,
+      "l2_to_baseline": 0.14807076752185822,
+      "jerk_ratio": 1.0083283185958862,
+      "per_pair_collision_rate": [
+        0.98125,
+        0.78125,
+        0.5625,
+        0.70625,
+        0.4625,
+        0.525,
+        0.55625,
+        0.675
+      ],
+      "delta_collision_ci": [
+        0.09609374999999998,
+        0.17031249999999998
+      ],
+      "net_ci": [
+        -0.37129657278051276,
+        -0.20459933315262693
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.019461077844311378
+    },
+    "probe_sae_a2_early": {
+      "collision_rate": 0.5609375,
+      "fixed_rate": 0.1407185628742515,
+      "broken_rate": 0.23529411764705882,
+      "l2_to_baseline": 0.27347278594970703,
+      "jerk_ratio": 1.01408052444458,
+      "per_pair_collision_rate": [
+        0.66875,
+        0.51875,
+        0.5875,
+        0.63125,
+        0.4125,
+        0.45625,
+        0.56875,
+        0.64375
+      ],
+      "delta_collision_ci": [
+        0.010917968749999936,
+        0.06486328125000007
+      ],
+      "net_ci": [
+        -0.143655421154689,
+        -0.04302128513855269
+      ],
+      "rollout_success": 0.64453125,
+      "fixed_and_reaches_goal": 0.10029940119760479
+    },
+    "probe_sae_a2_middle": {
+      "collision_rate": 0.5265625,
+      "fixed_rate": 0.0374251497005988,
+      "broken_rate": 0.05065359477124183,
+      "l2_to_baseline": 0.04142512008547783,
+      "jerk_ratio": 1.0032763481140137,
+      "per_pair_collision_rate": [
+        0.6875,
+        0.50625,
+        0.45625,
+        0.6,
+        0.4125,
+        0.48125,
+        0.53125,
+        0.5375
+      ],
+      "delta_collision_ci": [
+        -0.007031250000000044,
+        0.017988281250000068
+      ],
+      "net_ci": [
+        -0.04147048432288322,
+        0.011435591570367403
+      ],
+      "rollout_success": 0.66171875,
+      "fixed_and_reaches_goal": 0.02694610778443114
+    },
+    "probe_sae_a2_late": {
+      "collision_rate": 0.821875,
+      "fixed_rate": 0.0374251497005988,
+      "broken_rate": 0.6683006535947712,
+      "l2_to_baseline": 0.33687958121299744,
+      "jerk_ratio": 1.0623173713684082,
+      "per_pair_collision_rate": [
+        1.0,
+        0.91875,
+        0.68125,
+        0.94375,
+        0.6125,
+        0.59375,
+        0.98125,
+        0.84375
+      ],
+      "delta_collision_ci": [
+        0.26093749999999993,
+        0.33984375
+      ],
+      "net_ci": [
+        -0.7210270545600259,
+        -0.5416202953176619
+      ],
+      "rollout_success": 0.6578125,
+      "fixed_and_reaches_goal": 0.03143712574850299
+    },
+    "probe_sae_a4_early": {
+      "collision_rate": 0.62890625,
+      "fixed_rate": 0.20059880239520958,
+      "broken_rate": 0.44281045751633985,
+      "l2_to_baseline": 0.579473614692688,
+      "jerk_ratio": 1.0535701513290405,
+      "per_pair_collision_rate": [
+        0.76875,
+        0.54375,
+        0.66875,
+        0.65625,
+        0.45625,
+        0.48125,
+        0.68125,
+        0.775
+      ],
+      "delta_collision_ci": [
+        0.07029296875,
+        0.14140624999999996
+      ],
+      "net_ci": [
+        -0.3087857845951257,
+        -0.16614396677795965
+      ],
+      "rollout_success": 0.62578125,
+      "fixed_and_reaches_goal": 0.13922155688622753
+    },
+    "probe_sae_a4_middle": {
+      "collision_rate": 0.53984375,
+      "fixed_rate": 0.0748502994011976,
+      "broken_rate": 0.119281045751634,
+      "l2_to_baseline": 0.0934278666973114,
+      "jerk_ratio": 1.0143227577209473,
+      "per_pair_collision_rate": [
+        0.8,
+        0.48125,
+        0.46875,
+        0.5875,
+        0.3875,
+        0.4875,
+        0.58125,
+        0.525
+      ],
+      "delta_collision_ci": [
+        -0.00390625,
+        0.04375000000000007
+      ],
+      "net_ci": [
+        -0.10104623425623617,
+        0.0033387107328869477
+      ],
+      "rollout_success": 0.6578125,
+      "fixed_and_reaches_goal": 0.05688622754491018
+    },
+    "probe_sae_a4_late": {
+      "collision_rate": 0.95234375,
+      "fixed_rate": 0.019461077844311378,
+      "broken_rate": 0.9215686274509803,
+      "l2_to_baseline": 1.400227665901184,
+      "jerk_ratio": 1.4433358907699585,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.98125,
+        0.6375,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.38671875,
+        0.47501953125
+      ],
+      "net_ci": [
+        -0.9624676730451945,
+        -0.8307131605767599
+      ],
+      "rollout_success": 0.51171875,
+      "fixed_and_reaches_goal": 0.019461077844311378
+    },
+    "probe_sae_a8_early": {
+      "collision_rate": 0.796875,
+      "fixed_rate": 0.13323353293413173,
+      "broken_rate": 0.7205882352941176,
+      "l2_to_baseline": 1.0721040964126587,
+      "jerk_ratio": 1.1437928676605225,
+      "per_pair_collision_rate": [
+        0.975,
+        0.69375,
+        0.83125,
+        0.74375,
+        0.575,
+        0.70625,
+        0.91875,
+        0.93125
+      ],
+      "delta_collision_ci": [
+        0.22734375000000007,
+        0.31876953124999996
+      ],
+      "net_ci": [
+        -0.656859992511201,
+        -0.5071526618204671
+      ],
+      "rollout_success": 0.58203125,
+      "fixed_and_reaches_goal": 0.11077844311377245
+    },
+    "probe_sae_a8_middle": {
+      "collision_rate": 0.57421875,
+      "fixed_rate": 0.12425149700598802,
+      "broken_rate": 0.24509803921568626,
+      "l2_to_baseline": 0.21569162607192993,
+      "jerk_ratio": 1.0489407777786255,
+      "per_pair_collision_rate": [
+        0.89375,
+        0.5,
+        0.49375,
+        0.6,
+        0.375,
+        0.51875,
+        0.75625,
+        0.45625
+      ],
+      "delta_collision_ci": [
+        0.013281250000000022,
+        0.09220703125000007
+      ],
+      "net_ci": [
+        -0.20141807578301707,
+        -0.04164454198473284
+      ],
+      "rollout_success": 0.65390625,
+      "fixed_and_reaches_goal": 0.1062874251497006
+    },
+    "probe_sae_a8_late": {
+      "collision_rate": 0.9859375,
+      "fixed_rate": 0.010479041916167664,
+      "broken_rate": 0.9820261437908496,
+      "l2_to_baseline": 2.5777604579925537,
+      "jerk_ratio": 1.8953286409378052,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.8875,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.42890625000000004,
+        0.5015625
+      ],
+      "net_ci": [
+        -0.9953467199953684,
+        -0.9420992878502732
+      ],
+      "rollout_success": 0.18359375,
+      "fixed_and_reaches_goal": 0.0029940119760479044
+    },
+    "probe_sae_a16_early": {
+      "collision_rate": 0.83203125,
+      "fixed_rate": 0.12574850299401197,
+      "broken_rate": 0.7859477124183006,
+      "l2_to_baseline": 1.3198524713516235,
+      "jerk_ratio": 1.197396159172058,
+      "per_pair_collision_rate": [
+        0.9875,
+        0.69375,
+        0.90625,
+        0.78125,
+        0.61875,
+        0.825,
+        0.9625,
+        0.88125
+      ],
+      "delta_collision_ci": [
+        0.26171875,
+        0.35624999999999996
+      ],
+      "net_ci": [
+        -0.7277060304174793,
+        -0.5831116190029692
+      ],
+      "rollout_success": 0.5375,
+      "fixed_and_reaches_goal": 0.11377245508982035
+    },
+    "probe_sae_a16_middle": {
+      "collision_rate": 0.70546875,
+      "fixed_rate": 0.17664670658682635,
+      "broken_rate": 0.576797385620915,
+      "l2_to_baseline": 0.5960608124732971,
+      "jerk_ratio": 1.14570951461792,
+      "per_pair_collision_rate": [
+        0.95,
+        0.63125,
+        0.6,
+        0.70625,
+        0.53125,
+        0.68125,
+        0.9875,
+        0.55625
+      ],
+      "delta_collision_ci": [
+        0.13593750000000004,
+        0.23126953125000005
+      ],
+      "net_ci": [
+        -0.4894640845073298,
+        -0.3092943156375605
+      ],
+      "rollout_success": 0.6375,
+      "fixed_and_reaches_goal": 0.15718562874251496
+    },
+    "probe_sae_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 3.1031768321990967,
+      "jerk_ratio": 2.4474704265594482,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.2390625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "probe_raw_a1_early": {
+      "collision_rate": 0.54453125,
+      "fixed_rate": 0.13323353293413173,
+      "broken_rate": 0.19281045751633988,
+      "l2_to_baseline": 0.22974227368831635,
+      "jerk_ratio": 1.0037376880645752,
+      "per_pair_collision_rate": [
+        0.6875,
+        0.50625,
+        0.5125,
+        0.68125,
+        0.43125,
+        0.5375,
+        0.5375,
+        0.4625
+      ],
+      "delta_collision_ci": [
+        -0.0008007812500000616,
+        0.04531249999999998
+      ],
+      "net_ci": [
+        -0.10173562055233813,
+        -0.016026326308251827
+      ],
+      "rollout_success": 0.65546875,
+      "fixed_and_reaches_goal": 0.09431137724550898
+    },
+    "probe_raw_a1_middle": {
+      "collision_rate": 0.528125,
+      "fixed_rate": 0.023952095808383235,
+      "broken_rate": 0.0392156862745098,
+      "l2_to_baseline": 0.022458592429757118,
+      "jerk_ratio": 1.0013242959976196,
+      "per_pair_collision_rate": [
+        0.6625,
+        0.5125,
+        0.425,
+        0.5875,
+        0.41875,
+        0.50625,
+        0.53125,
+        0.58125
+      ],
+      "delta_collision_ci": [
+        -0.0015625000000000222,
+        0.014843750000000044
+      ],
+      "net_ci": [
+        -0.034020531915732344,
+        0.0008771169206456583
+      ],
+      "rollout_success": 0.66328125,
+      "fixed_and_reaches_goal": 0.01347305389221557
+    },
+    "probe_raw_a1_late": {
+      "collision_rate": 0.61640625,
+      "fixed_rate": 0.061377245508982034,
+      "broken_rate": 0.2647058823529412,
+      "l2_to_baseline": 0.12358514219522476,
+      "jerk_ratio": 1.0119320154190063,
+      "per_pair_collision_rate": [
+        0.8125,
+        0.65625,
+        0.5875,
+        0.76875,
+        0.5875,
+        0.54375,
+        0.375,
+        0.6
+      ],
+      "delta_collision_ci": [
+        0.06015625000000002,
+        0.12890625
+      ],
+      "net_ci": [
+        -0.2734102871139605,
+        -0.13415097509416632
+      ],
+      "rollout_success": 0.659375,
+      "fixed_and_reaches_goal": 0.014970059880239521
+    },
+    "probe_raw_a2_early": {
+      "collision_rate": 0.590625,
+      "fixed_rate": 0.18862275449101795,
+      "broken_rate": 0.34967320261437906,
+      "l2_to_baseline": 0.4284515678882599,
+      "jerk_ratio": 1.0124398469924927,
+      "per_pair_collision_rate": [
+        0.78125,
+        0.525,
+        0.59375,
+        0.725,
+        0.51875,
+        0.60625,
+        0.55625,
+        0.41875
+      ],
+      "delta_collision_ci": [
+        0.03359374999999998,
+        0.10470703124999997
+      ],
+      "net_ci": [
+        -0.22015624784460067,
+        -0.0955224997217416
+      ],
+      "rollout_success": 0.634375,
+      "fixed_and_reaches_goal": 0.12275449101796407
+    },
+    "probe_raw_a2_middle": {
+      "collision_rate": 0.53984375,
+      "fixed_rate": 0.03592814371257485,
+      "broken_rate": 0.07679738562091504,
+      "l2_to_baseline": 0.04607671871781349,
+      "jerk_ratio": 1.004929542541504,
+      "per_pair_collision_rate": [
+        0.7,
+        0.525,
+        0.44375,
+        0.5875,
+        0.425,
+        0.53125,
+        0.51875,
+        0.5875
+      ],
+      "delta_collision_ci": [
+        0.0054687500000000205,
+        0.03126953124999998
+      ],
+      "net_ci": [
+        -0.07208205900965904,
+        -0.013195434093868908
+      ],
+      "rollout_success": 0.665625,
+      "fixed_and_reaches_goal": 0.019461077844311378
+    },
+    "probe_raw_a2_late": {
+      "collision_rate": 0.7953125,
+      "fixed_rate": 0.041916167664670656,
+      "broken_rate": 0.6176470588235294,
+      "l2_to_baseline": 0.2592352330684662,
+      "jerk_ratio": 1.0432740449905396,
+      "per_pair_collision_rate": [
+        0.99375,
+        0.84375,
+        0.825,
+        0.93125,
+        0.76875,
+        0.65625,
+        0.7125,
+        0.63125
+      ],
+      "delta_collision_ci": [
+        0.23357421875000003,
+        0.3140625
+      ],
+      "net_ci": [
+        -0.6582403893260738,
+        -0.496207892123328
+      ],
+      "rollout_success": 0.6453125,
+      "fixed_and_reaches_goal": 0.010479041916167664
+    },
+    "probe_raw_a4_early": {
+      "collision_rate": 0.7109375,
+      "fixed_rate": 0.1721556886227545,
+      "broken_rate": 0.5833333333333334,
+      "l2_to_baseline": 0.771805465221405,
+      "jerk_ratio": 1.0478010177612305,
+      "per_pair_collision_rate": [
+        0.9125,
+        0.5875,
+        0.75,
+        0.84375,
+        0.68125,
+        0.6125,
+        0.8125,
+        0.4875
+      ],
+      "delta_collision_ci": [
+        0.140625,
+        0.23203125000000002
+      ],
+      "net_ci": [
+        -0.4935570902883605,
+        -0.3238099736221394
+      ],
+      "rollout_success": 0.57734375,
+      "fixed_and_reaches_goal": 0.12874251497005987
+    },
+    "probe_raw_a4_middle": {
+      "collision_rate": 0.55546875,
+      "fixed_rate": 0.07035928143712575,
+      "broken_rate": 0.14705882352941177,
+      "l2_to_baseline": 0.10790722072124481,
+      "jerk_ratio": 1.0219053030014038,
+      "per_pair_collision_rate": [
+        0.79375,
+        0.54375,
+        0.425,
+        0.55,
+        0.45,
+        0.525,
+        0.55,
+        0.60625
+      ],
+      "delta_collision_ci": [
+        0.010937500000000044,
+        0.05705078125000007
+      ],
+      "net_ci": [
+        -0.12573499810099648,
+        -0.030645147535224293
+      ],
+      "rollout_success": 0.65546875,
+      "fixed_and_reaches_goal": 0.04491017964071856
+    },
+    "probe_raw_a4_late": {
+      "collision_rate": 0.95625,
+      "fixed_rate": 0.005988023952095809,
+      "broken_rate": 0.9150326797385621,
+      "l2_to_baseline": 0.6560962796211243,
+      "jerk_ratio": 1.1841684579849243,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9,
+        0.79375,
+        1.0,
+        0.95625
+      ],
+      "delta_collision_ci": [
+        0.39998046875000004,
+        0.47187500000000004
+      ],
+      "net_ci": [
+        -0.952663920599769,
+        -0.8601654697897102
+      ],
+      "rollout_success": 0.56328125,
+      "fixed_and_reaches_goal": 0.005988023952095809
+    },
+    "probe_raw_a8_early": {
+      "collision_rate": 0.796875,
+      "fixed_rate": 0.15568862275449102,
+      "broken_rate": 0.7450980392156863,
+      "l2_to_baseline": 1.178279995918274,
+      "jerk_ratio": 1.1272547245025635,
+      "per_pair_collision_rate": [
+        0.99375,
+        0.68125,
+        0.8,
+        0.80625,
+        0.7625,
+        0.7,
+        0.95,
+        0.68125
+      ],
+      "delta_collision_ci": [
+        0.234375,
+        0.32109374999999996
+      ],
+      "net_ci": [
+        -0.6599153685408921,
+        -0.5199126151101586
+      ],
+      "rollout_success": 0.48984375,
+      "fixed_and_reaches_goal": 0.1122754491017964
+    },
+    "probe_raw_a8_middle": {
+      "collision_rate": 0.6125,
+      "fixed_rate": 0.1122754491017964,
+      "broken_rate": 0.31209150326797386,
+      "l2_to_baseline": 0.27211064100265503,
+      "jerk_ratio": 1.0692167282104492,
+      "per_pair_collision_rate": [
+        0.95625,
+        0.5625,
+        0.40625,
+        0.5375,
+        0.54375,
+        0.54375,
+        0.63125,
+        0.71875
+      ],
+      "delta_collision_ci": [
+        0.05154296874999996,
+        0.12968749999999996
+      ],
+      "net_ci": [
+        -0.28136491933466057,
+        -0.12341288758508871
+      ],
+      "rollout_success": 0.6421875,
+      "fixed_and_reaches_goal": 0.06736526946107785
+    },
+    "probe_raw_a8_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 2.3111205101013184,
+      "jerk_ratio": 1.6471998691558838,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.2484375,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "probe_raw_a16_early": {
+      "collision_rate": 0.83125,
+      "fixed_rate": 0.13323353293413173,
+      "broken_rate": 0.7924836601307189,
+      "l2_to_baseline": 1.5712929964065552,
+      "jerk_ratio": 1.2196086645126343,
+      "per_pair_collision_rate": [
+        0.9875,
+        0.83125,
+        0.90625,
+        0.85625,
+        0.69375,
+        0.68125,
+        0.94375,
+        0.75
+      ],
+      "delta_collision_ci": [
+        0.26794921875,
+        0.35080078124999997
+      ],
+      "net_ci": [
+        -0.7187127017899934,
+        -0.591219264608945
+      ],
+      "rollout_success": 0.4140625,
+      "fixed_and_reaches_goal": 0.09880239520958084
+    },
+    "probe_raw_a16_middle": {
+      "collision_rate": 0.6859375,
+      "fixed_rate": 0.1781437125748503,
+      "broken_rate": 0.5375816993464052,
+      "l2_to_baseline": 0.734397828578949,
+      "jerk_ratio": 1.1523915529251099,
+      "per_pair_collision_rate": [
+        0.9875,
+        0.69375,
+        0.41875,
+        0.5625,
+        0.65,
+        0.625,
+        0.7125,
+        0.8375
+      ],
+      "delta_collision_ci": [
+        0.12343749999999998,
+        0.20546874999999998
+      ],
+      "net_ci": [
+        -0.4463466557205706,
+        -0.2728499384237094
+      ],
+      "rollout_success": 0.55,
+      "fixed_and_reaches_goal": 0.1317365269461078
+    },
+    "probe_raw_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 3.2559292316436768,
+      "jerk_ratio": 1.9251083135604858,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.1421875,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "pair_sae_a1_early": {
+      "collision_rate": 0.5171875,
+      "fixed_rate": 0.1497005988023952,
+      "broken_rate": 0.15359477124183007,
+      "l2_to_baseline": 0.23897594213485718,
+      "jerk_ratio": 0.9913315176963806,
+      "per_pair_collision_rate": [
+        0.5125,
+        0.5125,
+        0.60625,
+        0.58125,
+        0.38125,
+        0.475,
+        0.48125,
+        0.5875
+      ],
+      "delta_collision_ci": [
+        -0.03203125000000001,
+        0.021874999999999978
+      ],
+      "net_ci": [
+        -0.049958620159547905,
+        0.04638007717620314
+      ],
+      "rollout_success": 0.64921875,
+      "fixed_and_reaches_goal": 0.09431137724550898
+    },
+    "pair_sae_a1_middle": {
+      "collision_rate": 0.52578125,
+      "fixed_rate": 0.03143712574850299,
+      "broken_rate": 0.042483660130718956,
+      "l2_to_baseline": 0.03294732794165611,
+      "jerk_ratio": 1.0032336711883545,
+      "per_pair_collision_rate": [
+        0.68125,
+        0.51875,
+        0.4375,
+        0.5875,
+        0.41875,
+        0.4875,
+        0.50625,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        -0.006249999999999978,
+        0.014843749999999933
+      ],
+      "net_ci": [
+        -0.03351273270792648,
+        0.010535310993102606
+      ],
+      "rollout_success": 0.6625,
+      "fixed_and_reaches_goal": 0.017964071856287425
+    },
+    "pair_sae_a1_late": {
+      "collision_rate": 0.58125,
+      "fixed_rate": 0.04790419161676647,
+      "broken_rate": 0.17647058823529413,
+      "l2_to_baseline": 0.06459267437458038,
+      "jerk_ratio": 1.0034176111221313,
+      "per_pair_collision_rate": [
+        0.65,
+        0.6875,
+        0.56875,
+        0.825,
+        0.43125,
+        0.49375,
+        0.4375,
+        0.55625
+      ],
+      "delta_collision_ci": [
+        0.03203125000000007,
+        0.08986328125000004
+      ],
+      "net_ci": [
+        -0.19041244770892496,
+        -0.07380683211939974
+      ],
+      "rollout_success": 0.659375,
+      "fixed_and_reaches_goal": 0.014970059880239521
+    },
+    "pair_sae_a2_early": {
+      "collision_rate": 0.5234375,
+      "fixed_rate": 0.2215568862275449,
+      "broken_rate": 0.24509803921568626,
+      "l2_to_baseline": 0.41072162985801697,
+      "jerk_ratio": 0.9950641393661499,
+      "per_pair_collision_rate": [
+        0.49375,
+        0.54375,
+        0.64375,
+        0.575,
+        0.375,
+        0.45625,
+        0.43125,
+        0.66875
+      ],
+      "delta_collision_ci": [
+        -0.03749999999999998,
+        0.03671875000000002
+      ],
+      "net_ci": [
+        -0.0866490946497625,
+        0.04561592726507498
+      ],
+      "rollout_success": 0.63828125,
+      "fixed_and_reaches_goal": 0.13622754491017963
+    },
+    "pair_sae_a2_middle": {
+      "collision_rate": 0.53828125,
+      "fixed_rate": 0.05389221556886228,
+      "broken_rate": 0.09313725490196079,
+      "l2_to_baseline": 0.0863783061504364,
+      "jerk_ratio": 1.0131577253341675,
+      "per_pair_collision_rate": [
+        0.74375,
+        0.54375,
+        0.4375,
+        0.575,
+        0.43125,
+        0.51875,
+        0.49375,
+        0.5625
+      ],
+      "delta_collision_ci": [
+        -0.0007812499999999556,
+        0.03515625
+      ],
+      "net_ci": [
+        -0.08062002539731085,
+        -0.0029254175446776177
+      ],
+      "rollout_success": 0.66171875,
+      "fixed_and_reaches_goal": 0.02844311377245509
+    },
+    "pair_sae_a2_late": {
+      "collision_rate": 0.64453125,
+      "fixed_rate": 0.08982035928143713,
+      "broken_rate": 0.3545751633986928,
+      "l2_to_baseline": 0.13147558271884918,
+      "jerk_ratio": 1.0175682306289673,
+      "per_pair_collision_rate": [
+        0.6625,
+        0.85625,
+        0.75,
+        0.975,
+        0.49375,
+        0.5125,
+        0.3375,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        0.07107421875000007,
+        0.17656249999999996
+      ],
+      "net_ci": [
+        -0.3718975237620903,
+        -0.1603859864837222
+      ],
+      "rollout_success": 0.65703125,
+      "fixed_and_reaches_goal": 0.029940119760479042
+    },
+    "pair_sae_a4_early": {
+      "collision_rate": 0.57578125,
+      "fixed_rate": 0.25748502994011974,
+      "broken_rate": 0.3937908496732026,
+      "l2_to_baseline": 0.6905942559242249,
+      "jerk_ratio": 1.0279548168182373,
+      "per_pair_collision_rate": [
+        0.51875,
+        0.575,
+        0.85,
+        0.56875,
+        0.40625,
+        0.53125,
+        0.33125,
+        0.825
+      ],
+      "delta_collision_ci": [
+        -0.0008007812500000644,
+        0.10546875
+      ],
+      "net_ci": [
+        -0.2260543418894093,
+        -0.03621874140130658
+      ],
+      "rollout_success": 0.59609375,
+      "fixed_and_reaches_goal": 0.14520958083832336
+    },
+    "pair_sae_a4_middle": {
+      "collision_rate": 0.56171875,
+      "fixed_rate": 0.08982035928143713,
+      "broken_rate": 0.18137254901960784,
+      "l2_to_baseline": 0.18036220967769623,
+      "jerk_ratio": 1.0372945070266724,
+      "per_pair_collision_rate": [
+        0.925,
+        0.525,
+        0.46875,
+        0.54375,
+        0.40625,
+        0.53125,
+        0.5375,
+        0.55625
+      ],
+      "delta_collision_ci": [
+        0.009375000000000022,
+        0.07187500000000002
+      ],
+      "net_ci": [
+        -0.16173598513507967,
+        -0.02660252786820998
+      ],
+      "rollout_success": 0.65546875,
+      "fixed_and_reaches_goal": 0.06437125748502993
+    },
+    "pair_sae_a4_late": {
+      "collision_rate": 0.74453125,
+      "fixed_rate": 0.09131736526946108,
+      "broken_rate": 0.565359477124183,
+      "l2_to_baseline": 0.3036903142929077,
+      "jerk_ratio": 1.079179048538208,
+      "per_pair_collision_rate": [
+        0.83125,
+        0.99375,
+        0.975,
+        1.0,
+        0.5875,
+        0.63125,
+        0.3125,
+        0.625
+      ],
+      "delta_collision_ci": [
+        0.15625,
+        0.28517578125
+      ],
+      "net_ci": [
+        -0.5906236666205497,
+        -0.34747254065348127
+      ],
+      "rollout_success": 0.5984375,
+      "fixed_and_reaches_goal": 0.029940119760479042
+    },
+    "pair_sae_a8_early": {
+      "collision_rate": 0.7546875,
+      "fixed_rate": 0.18413173652694612,
+      "broken_rate": 0.6879084967320261,
+      "l2_to_baseline": 1.1696794033050537,
+      "jerk_ratio": 1.1455371379852295,
+      "per_pair_collision_rate": [
+        0.86875,
+        0.6625,
+        0.925,
+        0.78125,
+        0.5875,
+        0.59375,
+        0.725,
+        0.89375
+      ],
+      "delta_collision_ci": [
+        0.1875,
+        0.27423828125000005
+      ],
+      "net_ci": [
+        -0.5738437928328853,
+        -0.42649921476390396
+      ],
+      "rollout_success": 0.51015625,
+      "fixed_and_reaches_goal": 0.1317365269461078
+    },
+    "pair_sae_a8_middle": {
+      "collision_rate": 0.61171875,
+      "fixed_rate": 0.11826347305389222,
+      "broken_rate": 0.31699346405228757,
+      "l2_to_baseline": 0.33870813250541687,
+      "jerk_ratio": 1.081101417541504,
+      "per_pair_collision_rate": [
+        0.9875,
+        0.6,
+        0.41875,
+        0.575,
+        0.5125,
+        0.58125,
+        0.5875,
+        0.63125
+      ],
+      "delta_collision_ci": [
+        0.056230468750000026,
+        0.12812500000000004
+      ],
+      "net_ci": [
+        -0.2771119170196515,
+        -0.12489409343447869
+      ],
+      "rollout_success": 0.64140625,
+      "fixed_and_reaches_goal": 0.08383233532934131
+    },
+    "pair_sae_a8_late": {
+      "collision_rate": 0.98984375,
+      "fixed_rate": 0.0,
+      "broken_rate": 0.9787581699346405,
+      "l2_to_baseline": 1.176995873451233,
+      "jerk_ratio": 1.4278228282928467,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.91875,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.43435546875,
+        0.50314453125
+      ],
+      "net_ci": [
+        -0.9983081662650191,
+        -0.9535494872291022
+      ],
+      "rollout_success": 0.3296875,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "pair_sae_a16_early": {
+      "collision_rate": 0.79296875,
+      "fixed_rate": 0.1601796407185629,
+      "broken_rate": 0.7418300653594772,
+      "l2_to_baseline": 1.3504984378814697,
+      "jerk_ratio": 1.1959978342056274,
+      "per_pair_collision_rate": [
+        0.96875,
+        0.76875,
+        0.9125,
+        0.74375,
+        0.55,
+        0.54375,
+        0.9125,
+        0.94375
+      ],
+      "delta_collision_ci": [
+        0.22107421874999997,
+        0.32265625
+      ],
+      "net_ci": [
+        -0.6694862565296149,
+        -0.4890198425441142
+      ],
+      "rollout_success": 0.4734375,
+      "fixed_and_reaches_goal": 0.13622754491017963
+    },
+    "pair_sae_a16_middle": {
+      "collision_rate": 0.69453125,
+      "fixed_rate": 0.19161676646706588,
+      "broken_rate": 0.5702614379084967,
+      "l2_to_baseline": 0.6320132613182068,
+      "jerk_ratio": 1.1648435592651367,
+      "per_pair_collision_rate": [
+        1.0,
+        0.7625,
+        0.33125,
+        0.63125,
+        0.55,
+        0.6625,
+        0.7875,
+        0.83125
+      ],
+      "delta_collision_ci": [
+        0.12732421874999997,
+        0.22265625
+      ],
+      "net_ci": [
+        -0.47874552255686187,
+        -0.2828761789438532
+      ],
+      "rollout_success": 0.58359375,
+      "fixed_and_reaches_goal": 0.13323353293413173
+    },
+    "pair_sae_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 2.3665857315063477,
+      "jerk_ratio": 2.060537576675415,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.253125,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "pair_raw_a1_early": {
+      "collision_rate": 0.51171875,
+      "fixed_rate": 0.1437125748502994,
+      "broken_rate": 0.13562091503267973,
+      "l2_to_baseline": 0.21026843786239624,
+      "jerk_ratio": 0.9969637393951416,
+      "per_pair_collision_rate": [
+        0.6625,
+        0.5125,
+        0.5375,
+        0.6,
+        0.40625,
+        0.50625,
+        0.43125,
+        0.4375
+      ],
+      "delta_collision_ci": [
+        -0.03828124999999993,
+        0.014062499999999978
+      ],
+      "net_ci": [
+        -0.036607670448365125,
+        0.05978816409494826
+      ],
+      "rollout_success": 0.665625,
+      "fixed_and_reaches_goal": 0.11077844311377245
+    },
+    "pair_raw_a1_middle": {
+      "collision_rate": 0.52890625,
+      "fixed_rate": 0.020958083832335328,
+      "broken_rate": 0.03758169934640523,
+      "l2_to_baseline": 0.026905391365289688,
+      "jerk_ratio": 1.0009981393814087,
+      "per_pair_collision_rate": [
+        0.64375,
+        0.51875,
+        0.4625,
+        0.6,
+        0.425,
+        0.4875,
+        0.51875,
+        0.575
+      ],
+      "delta_collision_ci": [
+        -0.002343749999999978,
+        0.016406249999999956
+      ],
+      "net_ci": [
+        -0.03575875961732671,
+        0.0009953375555450045
+      ],
+      "rollout_success": 0.66015625,
+      "fixed_and_reaches_goal": 0.01347305389221557
+    },
+    "pair_raw_a1_late": {
+      "collision_rate": 0.47265625,
+      "fixed_rate": 0.15568862275449102,
+      "broken_rate": 0.06699346405228758,
+      "l2_to_baseline": 0.0634545311331749,
+      "jerk_ratio": 0.9964843988418579,
+      "per_pair_collision_rate": [
+        0.6875,
+        0.425,
+        0.29375,
+        0.5375,
+        0.375,
+        0.4875,
+        0.375,
+        0.6
+      ],
+      "delta_collision_ci": [
+        -0.07187500000000002,
+        -0.025781250000000033
+      ],
+      "net_ci": [
+        0.04285441504661856,
+        0.13715748299540456
+      ],
+      "rollout_success": 0.6484375,
+      "fixed_and_reaches_goal": 0.09131736526946108
+    },
+    "pair_raw_a2_early": {
+      "collision_rate": 0.47734375,
+      "fixed_rate": 0.24251497005988024,
+      "broken_rate": 0.1715686274509804,
+      "l2_to_baseline": 0.35974785685539246,
+      "jerk_ratio": 0.9967442750930786,
+      "per_pair_collision_rate": [
+        0.6625,
+        0.5125,
+        0.575,
+        0.5625,
+        0.3875,
+        0.40625,
+        0.38125,
+        0.33125
+      ],
+      "delta_collision_ci": [
+        -0.08281249999999996,
+        -0.009355468749999932
+      ],
+      "net_ci": [
+        0.009683083154571247,
+        0.1376372785623274
+      ],
+      "rollout_success": 0.66328125,
+      "fixed_and_reaches_goal": 0.18562874251497005
+    },
+    "pair_raw_a2_middle": {
+      "collision_rate": 0.53984375,
+      "fixed_rate": 0.038922155688622756,
+      "broken_rate": 0.08006535947712418,
+      "l2_to_baseline": 0.055679820477962494,
+      "jerk_ratio": 1.0032950639724731,
+      "per_pair_collision_rate": [
+        0.6625,
+        0.50625,
+        0.5,
+        0.6,
+        0.4375,
+        0.5125,
+        0.53125,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        0.004687500000000067,
+        0.032832031250000004
+      ],
+      "net_ci": [
+        -0.07143999476385689,
+        -0.01597011699976465
+      ],
+      "rollout_success": 0.659375,
+      "fixed_and_reaches_goal": 0.025449101796407185
+    },
+    "pair_raw_a2_late": {
+      "collision_rate": 0.5015625,
+      "fixed_rate": 0.20808383233532934,
+      "broken_rate": 0.184640522875817,
+      "l2_to_baseline": 0.12986312806606293,
+      "jerk_ratio": 1.0006773471832275,
+      "per_pair_collision_rate": [
+        0.83125,
+        0.4375,
+        0.25625,
+        0.475,
+        0.35,
+        0.53125,
+        0.38125,
+        0.75
+      ],
+      "delta_collision_ci": [
+        -0.05937500000000001,
+        0.01953125
+      ],
+      "net_ci": [
+        -0.05835266174995875,
+        0.10334996766890331
+      ],
+      "rollout_success": 0.6296875,
+      "fixed_and_reaches_goal": 0.12425149700598802
+    },
+    "pair_raw_a4_early": {
+      "collision_rate": 0.509375,
+      "fixed_rate": 0.3008982035928144,
+      "broken_rate": 0.3022875816993464,
+      "l2_to_baseline": 0.5747926235198975,
+      "jerk_ratio": 1.0136140584945679,
+      "per_pair_collision_rate": [
+        0.73125,
+        0.55625,
+        0.65,
+        0.65,
+        0.36875,
+        0.40625,
+        0.4875,
+        0.225
+      ],
+      "delta_collision_ci": [
+        -0.06408203124999996,
+        0.03749999999999998
+      ],
+      "net_ci": [
+        -0.08314717772479949,
+        0.09475464244021335
+      ],
+      "rollout_success": 0.6640625,
+      "fixed_and_reaches_goal": 0.23952095808383234
+    },
+    "pair_raw_a4_middle": {
+      "collision_rate": 0.55234375,
+      "fixed_rate": 0.0688622754491018,
+      "broken_rate": 0.1388888888888889,
+      "l2_to_baseline": 0.1057460755109787,
+      "jerk_ratio": 1.0088603496551514,
+      "per_pair_collision_rate": [
+        0.675,
+        0.5125,
+        0.525,
+        0.61875,
+        0.46875,
+        0.53125,
+        0.5125,
+        0.575
+      ],
+      "delta_collision_ci": [
+        0.012500000000000067,
+        0.047656249999999956
+      ],
+      "net_ci": [
+        -0.10568431762722443,
+        -0.034890856862271294
+      ],
+      "rollout_success": 0.6484375,
+      "fixed_and_reaches_goal": 0.04341317365269461
+    },
+    "pair_raw_a4_late": {
+      "collision_rate": 0.64921875,
+      "fixed_rate": 0.24550898203592814,
+      "broken_rate": 0.5343137254901961,
+      "l2_to_baseline": 0.2850331664085388,
+      "jerk_ratio": 1.0349485874176025,
+      "per_pair_collision_rate": [
+        1.0,
+        0.525,
+        0.2375,
+        0.6375,
+        0.30625,
+        0.74375,
+        0.74375,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.06560546874999994,
+        0.19142578124999998
+      ],
+      "net_ci": [
+        -0.4247923475664129,
+        -0.15722828557543284
+      ],
+      "rollout_success": 0.58125,
+      "fixed_and_reaches_goal": 0.1631736526946108
+    },
+    "pair_raw_a8_early": {
+      "collision_rate": 0.70390625,
+      "fixed_rate": 0.21407185628742514,
+      "broken_rate": 0.6143790849673203,
+      "l2_to_baseline": 1.0418068170547485,
+      "jerk_ratio": 1.1393722295761108,
+      "per_pair_collision_rate": [
+        0.85,
+        0.79375,
+        0.76875,
+        0.81875,
+        0.66875,
+        0.45625,
+        0.8875,
+        0.3875
+      ],
+      "delta_collision_ci": [
+        0.12419921875000005,
+        0.23673828124999996
+      ],
+      "net_ci": [
+        -0.4891747805890166,
+        -0.2941278715644037
+      ],
+      "rollout_success": 0.53984375,
+      "fixed_and_reaches_goal": 0.1721556886227545
+    },
+    "pair_raw_a8_middle": {
+      "collision_rate": 0.59296875,
+      "fixed_rate": 0.09131736526946108,
+      "broken_rate": 0.24836601307189543,
+      "l2_to_baseline": 0.2288122922182083,
+      "jerk_ratio": 1.0305315256118774,
+      "per_pair_collision_rate": [
+        0.70625,
+        0.54375,
+        0.5,
+        0.6875,
+        0.53125,
+        0.6,
+        0.59375,
+        0.58125
+      ],
+      "delta_collision_ci": [
+        0.050000000000000044,
+        0.09140625000000002
+      ],
+      "net_ci": [
+        -0.19437881602580961,
+        -0.12074573073512512
+      ],
+      "rollout_success": 0.6390625,
+      "fixed_and_reaches_goal": 0.05688622754491018
+    },
+    "pair_raw_a8_late": {
+      "collision_rate": 0.9375,
+      "fixed_rate": 0.07035928143712575,
+      "broken_rate": 0.946078431372549,
+      "l2_to_baseline": 0.8066789507865906,
+      "jerk_ratio": 1.2754188776016235,
+      "per_pair_collision_rate": [
+        1.0,
+        0.91875,
+        0.6625,
+        0.99375,
+        0.93125,
+        0.99375,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.3773437500000001,
+        0.45783203125
+      ],
+      "net_ci": [
+        -0.9297545554805852,
+        -0.8143088920302678
+      ],
+      "rollout_success": 0.48125,
+      "fixed_and_reaches_goal": 0.03592814371257485
+    },
+    "pair_raw_a16_early": {
+      "collision_rate": 0.79921875,
+      "fixed_rate": 0.15568862275449102,
+      "broken_rate": 0.75,
+      "l2_to_baseline": 1.3470966815948486,
+      "jerk_ratio": 1.202358365058899,
+      "per_pair_collision_rate": [
+        0.93125,
+        0.8625,
+        0.8,
+        0.93125,
+        0.6625,
+        0.675,
+        0.825,
+        0.70625
+      ],
+      "delta_collision_ci": [
+        0.23828125,
+        0.31484375000000003
+      ],
+      "net_ci": [
+        -0.6541204310731927,
+        -0.5238444869126314
+      ],
+      "rollout_success": 0.42734375,
+      "fixed_and_reaches_goal": 0.08982035928143713
+    },
+    "pair_raw_a16_middle": {
+      "collision_rate": 0.734375,
+      "fixed_rate": 0.14221556886227546,
+      "broken_rate": 0.5996732026143791,
+      "l2_to_baseline": 0.8333537578582764,
+      "jerk_ratio": 1.1913206577301025,
+      "per_pair_collision_rate": [
+        0.8875,
+        0.84375,
+        0.3875,
+        0.96875,
+        0.71875,
+        0.68125,
+        0.9125,
+        0.475
+      ],
+      "delta_collision_ci": [
+        0.16249999999999998,
+        0.26720703125
+      ],
+      "net_ci": [
+        -0.5602966069404113,
+        -0.35332082780031704
+      ],
+      "rollout_success": 0.534375,
+      "fixed_and_reaches_goal": 0.10479041916167664
+    },
+    "pair_raw_a16_late": {
+      "collision_rate": 1.0,
+      "fixed_rate": 0.0,
+      "broken_rate": 1.0,
+      "l2_to_baseline": 2.229480743408203,
+      "jerk_ratio": 1.8843802213668823,
+      "per_pair_collision_rate": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "delta_collision_ci": [
+        0.44138671875,
+        0.51640625
+      ],
+      "net_ci": [
+        -1.0,
+        -1.0
+      ],
+      "rollout_success": 0.25625,
+      "fixed_and_reaches_goal": 0.0
+    },
+    "ablate_fail_a1_early": {
+      "collision_rate": 0.50625,
+      "fixed_rate": 0.07335329341317365,
+      "broken_rate": 0.04738562091503268,
+      "l2_to_baseline": 0.0871148556470871,
+      "jerk_ratio": 0.9984513521194458,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.40625,
+        0.44375,
+        0.60625,
+        0.4,
+        0.51875,
+        0.51875,
+        0.5375
+      ],
+      "delta_collision_ci": [
+        -0.035156249999999944,
+        0.0015625000000000222
+      ],
+      "net_ci": [
+        -0.006967750460017822,
+        0.06320339188496828
+      ],
+      "rollout_success": 0.65234375,
+      "fixed_and_reaches_goal": 0.0688622754491018
+    },
+    "ablate_fail_a1_middle": {
+      "collision_rate": 0.51875,
+      "fixed_rate": 0.005988023952095809,
+      "broken_rate": 0.0,
+      "l2_to_baseline": 0.004860155750066042,
+      "jerk_ratio": 0.9997639656066895,
+      "per_pair_collision_rate": [
+        0.6125,
+        0.50625,
+        0.44375,
+        0.60625,
+        0.40625,
+        0.4875,
+        0.51875,
+        0.56875
+      ],
+      "delta_collision_ci": [
+        -0.006250000000000035,
+        -0.0007812499999999556
+      ],
+      "net_ci": [
+        0.0014576729007261045,
+        0.012233353970844824
+      ],
+      "rollout_success": 0.6609375,
+      "fixed_and_reaches_goal": 0.004491017964071856
+    },
+    "ablate_fail_a1_late": {
+      "collision_rate": 0.5078125,
+      "fixed_rate": 0.04940119760479042,
+      "broken_rate": 0.024509803921568627,
+      "l2_to_baseline": 0.018629511818289757,
+      "jerk_ratio": 0.9989657402038574,
+      "per_pair_collision_rate": [
+        0.61875,
+        0.46875,
+        0.44375,
+        0.60625,
+        0.35,
+        0.475,
+        0.51875,
+        0.58125
+      ],
+      "delta_collision_ci": [
+        -0.028124999999999956,
+        -0.0031250000000000444
+      ],
+      "net_ci": [
+        0.0036446862320200528,
+        0.052917479112859406
+      ],
+      "rollout_success": 0.6609375,
+      "fixed_and_reaches_goal": 0.04640718562874251
+    }
+  },
+  "pair_fallbacks": {
+    "pair_sae": [],
+    "pair_raw": []
+  }
+}

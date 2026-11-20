@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below, and cite the works it builds on (see README)."
+title: "diffuser-lens: sparse autoencoders on a diffusion planner"
+authors:
+  - family-names: Wong
+    given-names: Ethan
+year: 2026
+license: MIT
+repository-code: "https://github.com/<your-github-user>/diffuser-lens"
+references:
+  - type: conference-paper
+    title: "Planning with Diffusion for Flexible Behavior Synthesis"
+    authors:
+      - {family-names: Janner, given-names: Michael}
+      - {family-names: Du, given-names: Yilun}
+      - {family-names: Tenenbaum, given-names: Joshua B.}
+      - {family-names: Levine, given-names: Sergey}
+    collection-title: "International Conference on Machine Learning"
+    year: 2022
+  - type: article
+    title: "Unpacking SDXL Turbo: Interpreting Text-to-Image Models with Sparse Autoencoders"
+    authors:
+      - {family-names: Surkov, given-names: Viacheslav}
+      - {family-names: Wendler, given-names: Chris}
+      - {family-names: Terekhov, given-names: Mikhail}
+      - {family-names: Deschenaux, given-names: Justin}
+      - {family-names: West, given-names: Robert}
+      - {family-names: Gulcehre, given-names: Caglar}
+    year: 2024
+    identifiers: [{type: other, value: "arXiv:2410.22366"}]
+  - type: article
+    title: "Scaling and evaluating sparse autoencoders"
+    authors:
+      - {family-names: Gao, given-names: Leo}
+      - {name: "et al."}
+    year: 2024
+    identifiers: [{type: other, value: "arXiv:2406.04093"}]
+  - type: article
+    title: "D4RL: Datasets for Deep Data-Driven Reinforcement Learning"
+    authors:
+      - {family-names: Fu, given-names: Justin}
+      - {family-names: Kumar, given-names: Aviral}
+      - {family-names: Nachum, given-names: Ofir}
+      - {family-names: Tucker, given-names: George}
+      - {family-names: Levine, given-names: Sergey}
+    year: 2020
+    identifiers: [{type: other, value: "arXiv:2004.07219"}]

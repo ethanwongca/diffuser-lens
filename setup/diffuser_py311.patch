@@ -1,0 +1,33 @@
+diff --git a/diffuser/datasets/buffer.py b/diffuser/datasets/buffer.py
+index 1ad2106..7173329 100644
+--- a/diffuser/datasets/buffer.py
++++ b/diffuser/datasets/buffer.py
+@@ -9,7 +9,7 @@ class ReplayBuffer:
+ 
+     def __init__(self, max_n_episodes, max_path_length, termination_penalty):
+         self._dict = {
+-            'path_lengths': np.zeros(max_n_episodes, dtype=np.int),
++            'path_lengths': np.zeros(max_n_episodes, dtype=int),
+         }
+         self._count = 0
+         self.max_n_episodes = max_n_episodes
+diff --git a/diffuser/utils/config.py b/diffuser/utils/config.py
+index fe83bcb..24131f6 100644
+--- a/diffuser/utils/config.py
++++ b/diffuser/utils/config.py
+@@ -1,5 +1,5 @@
+ import os
+-import collections
++import collections.abc
+ import importlib
+ import pickle
+ 
+@@ -18,7 +18,7 @@ def import_class(_class):
+     print(f'[ utils/config ] Imported {repo_name}.{module_name}:{class_name}')
+     return _class
+ 
+-class Config(collections.Mapping):
++class Config(collections.abc.Mapping):
+ 
+     def __init__(self, _class, verbose=True, savepath=None, device=None, **kwargs):
+         self._class = import_class(_class)

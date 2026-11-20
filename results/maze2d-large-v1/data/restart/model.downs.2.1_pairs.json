@@ -1,0 +1,2958 @@
+{
+ "args": {
+  "train_dir": "<repo>/runs/maze2d-large-v1_full/acts/pairs_train/maze2d-large-v1/2026-11-17_17-04-29/",
+  "test_dir": "<repo>/runs/maze2d-large-v1_full/acts/pairs_test/maze2d-large-v1/2026-11-17_17-04-34/",
+  "block": "model.downs.2.1",
+  "sae_path": "<repo>/runs/maze2d-large-v1_full/sae/model.downs.2.1_k16_hidden4096_auxk256_bs4096_lr0.0001/final",
+  "dataset": "maze2d-large-v1",
+  "fractions": "0.875,0.75,0.5",
+  "max_tries": 4,
+  "overlap_threshold": 0.05,
+  "C": 1.0,
+  "tag": "_pairs",
+  "out_path": "<repo>/runs/maze2d-large-v1_full/results/restart"
+ },
+ "T": 256,
+ "n_conditions": 100,
+ "single_try_failure_rate": 0.28,
+ "per_step": [
+  {
+   "t": 224,
+   "fraction_of_steps_to_decide": 0.125,
+   "curves": {
+    "sae": [
+     {
+      "threshold": 2.7957871704369088e-05,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.34125
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.30375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.9433333333333332
+     },
+     {
+      "threshold": 0.0005191200484064743,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.3075
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.27625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8899999999999999
+     },
+     {
+      "threshold": 0.0027569211928996644,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.28875
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.25
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8466666666666666
+     },
+     {
+      "threshold": 0.008937209880826516,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.26375
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.2375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8033333333333332
+     },
+     {
+      "threshold": 0.022005598284126064,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.22625
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.21375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7466666666666667
+     },
+     {
+      "threshold": 0.04599074667352932,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.21
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.17625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7
+     },
+     {
+      "threshold": 0.07552411153384343,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.1775
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.17
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6433333333333333
+     },
+     {
+      "threshold": 0.1276132667633762,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.14875
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.16125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.59
+     },
+     {
+      "threshold": 0.1963642071958148,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.125
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.13375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5499999999999999
+     },
+     {
+      "threshold": 0.29099171944228425,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.105
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.1375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.49666666666666665
+     },
+     {
+      "threshold": 0.39750397489842654,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.0975
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.095
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.45666666666666667
+     },
+     {
+      "threshold": 0.5109298647037727,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.0825
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.06875
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4
+     },
+     {
+      "threshold": 0.6252077741336028,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.07125
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.065
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.35333333333333344
+     },
+     {
+      "threshold": 0.735487595648929,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.05875
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.065
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.30999999999999994
+     },
+     {
+      "threshold": 0.8227703134183644,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.04625
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.05375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.27
+     },
+     {
+      "threshold": 0.9000245533791958,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.035
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.03875
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.22666666666666668
+     },
+     {
+      "threshold": 0.9503362691120381,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.03
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.02875
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.16666666666666663
+     },
+     {
+      "threshold": 0.9786412736728372,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.0175
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.015
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.1
+     },
+     {
+      "threshold": 0.9958085475099873,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.00875
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.0025
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.04666666666666666
+     },
+     {
+      "threshold": 0.999999998585895,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ],
+    "raw": [
+     {
+      "threshold": 0.19541904475450714,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.3425
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.335
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.9466666666666668
+     },
+     {
+      "threshold": 0.24019994000007025,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.3225
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.32625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.92
+     },
+     {
+      "threshold": 0.2797561316328134,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.29
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.25875
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8499999999999999
+     },
+     {
+      "threshold": 0.3086209590991659,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.27875
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.2625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8166666666666665
+     },
+     {
+      "threshold": 0.3376985300732675,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.26625
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.2275
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.78
+     },
+     {
+      "threshold": 0.36834356219452724,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.2325
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.2075
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.71
+     },
+     {
+      "threshold": 0.3972531130510028,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.20875
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.1775
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6433333333333333
+     },
+     {
+      "threshold": 0.4264389029361854,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.18875
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.14
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5833333333333333
+     },
+     {
+      "threshold": 0.4521339530550419,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.16125
+      },
+      "random": {
+       "failure_rate": 0.22,
+       "cost": 1.1125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5133333333333333
+     },
+     {
+      "threshold": 0.47801506422397266,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.14375
+      },
+      "random": {
+       "failure_rate": 0.23,
+       "cost": 1.095
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4533333333333333
+     },
+     {
+      "threshold": 0.5032633698414345,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.1275
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.11125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4233333333333333
+     },
+     {
+      "threshold": 0.5317146969261292,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.11375
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.08
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.38666666666666666
+     },
+     {
+      "threshold": 0.5557155811375347,
+      "detector": {
+       "failure_rate": 0.3,
+       "cost": 1.0925
+      },
+      "random": {
+       "failure_rate": 0.23,
+       "cost": 1.0675
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.33
+     },
+     {
+      "threshold": 0.582567414438212,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.08
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.0675
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.28333333333333327
+     },
+     {
+      "threshold": 0.6125975929472327,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.06875
+      },
+      "random": {
+       "failure_rate": 0.23,
+       "cost": 1.03375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.22666666666666668
+     },
+     {
+      "threshold": 0.6407037613307088,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.05
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.025
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.18666666666666668
+     },
+     {
+      "threshold": 0.6737135827956879,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.0425
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.015
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.13999999999999999
+     },
+     {
+      "threshold": 0.7132571151373269,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.03125
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.01625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.10333333333333332
+     },
+     {
+      "threshold": 0.7700860113975858,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.01125
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.00625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.05
+     },
+     {
+      "threshold": 0.9327120665504441,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ],
+    "plan": [
+     {
+      "threshold": 0.037231276862411136,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.33875
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.345
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.9533333333333335
+     },
+     {
+      "threshold": 0.06886260505175049,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.2975
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.3075
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8900000000000001
+     },
+     {
+      "threshold": 0.10620921562227977,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.26375
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.2475
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8366666666666667
+     },
+     {
+      "threshold": 0.145599052284226,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.2475
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.22125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.81
+     },
+     {
+      "threshold": 0.18322200493383298,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.2275
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.21
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7766666666666667
+     },
+     {
+      "threshold": 0.22472480005994996,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.20375
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.18375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7066666666666667
+     },
+     {
+      "threshold": 0.2687367298677587,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.185
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.165
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6633333333333333
+     },
+     {
+      "threshold": 0.3147245560446231,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.1625
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.1425
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6166666666666667
+     },
+     {
+      "threshold": 0.36635381012763696,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.13125
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.12625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5566666666666665
+     },
+     {
+      "threshold": 0.41994651464538246,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.115
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.08375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5099999999999999
+     },
+     {
+      "threshold": 0.474021887017437,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.0925
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.0825
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.46666666666666656
+     },
+     {
+      "threshold": 0.5314693895373446,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.0825
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.07
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.41999999999999993
+     },
+     {
+      "threshold": 0.5850956282122386,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.07375
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.06875
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.3733333333333333
+     },
+     {
+      "threshold": 0.6446993155325048,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.06125
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.05625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.33
+     },
+     {
+      "threshold": 0.7073626419816362,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.04875
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.03375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.27999999999999997
+     },
+     {
+      "threshold": 0.7620040050414866,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.03875
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.03375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.21999999999999997
+     },
+     {
+      "threshold": 0.8165799724208257,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.02625
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.02375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.16666666666666663
+     },
+     {
+      "threshold": 0.8733367626412237,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.0175
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.01375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.10333333333333332
+     },
+     {
+      "threshold": 0.9298134807573744,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.01
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.01
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.04333333333333333
+     },
+     {
+      "threshold": 0.9964478970122831,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "t": 192,
+   "fraction_of_steps_to_decide": 0.25,
+   "curves": {
+    "sae": [
+     {
+      "threshold": 2.545804666003347e-06,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.7
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.69
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.9600000000000002
+     },
+     {
+      "threshold": 4.6895203253450004e-05,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.6325
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.63
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.91
+     },
+     {
+      "threshold": 0.0002915391394188727,
+      "detector": {
+       "failure_rate": 0.21,
+       "cost": 1.5525
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.5425
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8433333333333334
+     },
+     {
+      "threshold": 0.0010952429527662797,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.495
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.4825
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.79
+     },
+     {
+      "threshold": 0.0034616623573451347,
+      "detector": {
+       "failure_rate": 0.19,
+       "cost": 1.4725
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.45
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7533333333333333
+     },
+     {
+      "threshold": 0.009214831766287445,
+      "detector": {
+       "failure_rate": 0.18,
+       "cost": 1.42
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.4
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6933333333333332
+     },
+     {
+      "threshold": 0.020197556820071367,
+      "detector": {
+       "failure_rate": 0.17,
+       "cost": 1.395
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.3975
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6566666666666667
+     },
+     {
+      "threshold": 0.044111940491757096,
+      "detector": {
+       "failure_rate": 0.18,
+       "cost": 1.3325
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.295
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5933333333333334
+     },
+     {
+      "threshold": 0.08741315781553871,
+      "detector": {
+       "failure_rate": 0.19,
+       "cost": 1.315
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.2725
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5566666666666666
+     },
+     {
+      "threshold": 0.16602226619827395,
+      "detector": {
+       "failure_rate": 0.19,
+       "cost": 1.29
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.2625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5233333333333333
+     },
+     {
+      "threshold": 0.29092701985451724,
+      "detector": {
+       "failure_rate": 0.21,
+       "cost": 1.26
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.17
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.48
+     },
+     {
+      "threshold": 0.4634087790928939,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.22
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.1425
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.43000000000000005
+     },
+     {
+      "threshold": 0.6488437999714385,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.18
+      },
+      "random": {
+       "failure_rate": 0.22,
+       "cost": 1.13
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.38
+     },
+     {
+      "threshold": 0.7986264968643678,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.13
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.13
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.31
+     },
+     {
+      "threshold": 0.8864978035665887,
+      "detector": {
+       "failure_rate": 0.31,
+       "cost": 1.0975
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.1
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.26666666666666666
+     },
+     {
+      "threshold": 0.95633964211217,
+      "detector": {
+       "failure_rate": 0.32,
+       "cost": 1.085
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.065
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.21
+     },
+     {
+      "threshold": 0.9842253779732194,
+      "detector": {
+       "failure_rate": 0.3,
+       "cost": 1.0575
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.0375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.15666666666666665
+     },
+     {
+      "threshold": 0.9957351926641328,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.0375
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.03
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.09333333333333334
+     },
+     {
+      "threshold": 0.9994937221620215,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.01
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0075
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.04333333333333333
+     },
+     {
+      "threshold": 0.9999999997145617,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ],
+    "raw": [
+     {
+      "threshold": 0.15553285151681998,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.6825
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.7
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.9366666666666668
+     },
+     {
+      "threshold": 0.20684345660937595,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.6375
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.66
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8933333333333333
+     },
+     {
+      "threshold": 0.24947538802938637,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.565
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.55
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.84
+     },
+     {
+      "threshold": 0.28641880115475626,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.5
+      },
+      "random": {
+       "failure_rate": 0.2,
+       "cost": 1.4475
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7666666666666666
+     },
+     {
+      "threshold": 0.32085394505402937,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.455
+      },
+      "random": {
+       "failure_rate": 0.35,
+       "cost": 1.41
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7299999999999999
+     },
+     {
+      "threshold": 0.3520322665229338,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.4175
+      },
+      "random": {
+       "failure_rate": 0.34,
+       "cost": 1.3475
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6766666666666665
+     },
+     {
+      "threshold": 0.38281968139276085,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.365
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.33
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6166666666666667
+     },
+     {
+      "threshold": 0.4127146424870596,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.32
+      },
+      "random": {
+       "failure_rate": 0.22,
+       "cost": 1.285
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5666666666666667
+     },
+     {
+      "threshold": 0.44162736773898176,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.2925
+      },
+      "random": {
+       "failure_rate": 0.21,
+       "cost": 1.2125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5066666666666666
+     },
+     {
+      "threshold": 0.47510776771566726,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.265
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.1675
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.47
+     },
+     {
+      "threshold": 0.5026044908961862,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.2425
+      },
+      "random": {
+       "failure_rate": 0.18,
+       "cost": 1.1925
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.43666666666666665
+     },
+     {
+      "threshold": 0.5320668705802079,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.2075
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.2
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.38
+     },
+     {
+      "threshold": 0.5595990522632448,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.1675
+      },
+      "random": {
+       "failure_rate": 0.23,
+       "cost": 1.1125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.33
+     },
+     {
+      "threshold": 0.5883757858497217,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.1525
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.11
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.2966666666666667
+     },
+     {
+      "threshold": 0.6169520181355292,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.1
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.0575
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.22666666666666666
+     },
+     {
+      "threshold": 0.6527420838985118,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.075
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.0675
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.18666666666666665
+     },
+     {
+      "threshold": 0.6885214912324635,
+      "detector": {
+       "failure_rate": 0.31,
+       "cost": 1.0525
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.04
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.13999999999999999
+     },
+     {
+      "threshold": 0.7352028626124758,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0375
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.015
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.09666666666666666
+     },
+     {
+      "threshold": 0.7996023525169578,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.0175
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.005
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.04333333333333334
+     },
+     {
+      "threshold": 0.9568991823566774,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ],
+    "plan": [
+     {
+      "threshold": 0.039592051861443676,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.6825
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.675
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.95
+     },
+     {
+      "threshold": 0.07192056420186513,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.5625
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.57
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8766666666666668
+     },
+     {
+      "threshold": 0.10856302946926157,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.515
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.5075
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8133333333333336
+     },
+     {
+      "threshold": 0.14300075246924082,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.4625
+      },
+      "random": {
+       "failure_rate": 0.33,
+       "cost": 1.47
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7633333333333334
+     },
+     {
+      "threshold": 0.1861290299251009,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.4
+      },
+      "random": {
+       "failure_rate": 0.23,
+       "cost": 1.39
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.71
+     },
+     {
+      "threshold": 0.23085971391422458,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.3725
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.335
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6866666666666665
+     },
+     {
+      "threshold": 0.2747360860437976,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.3375
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.35
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6566666666666666
+     },
+     {
+      "threshold": 0.3203910737805039,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.2975
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.265
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6000000000000001
+     },
+     {
+      "threshold": 0.36674038438609713,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.26
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.2025
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5400000000000001
+     },
+     {
+      "threshold": 0.41410310664046296,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.225
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.2375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4800000000000001
+     },
+     {
+      "threshold": 0.462137892213076,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.1975
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.16
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4333333333333334
+     },
+     {
+      "threshold": 0.5258041448108944,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.165
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.1625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.3966666666666668
+     },
+     {
+      "threshold": 0.5826805370373698,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.12
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0925
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.3300000000000001
+     },
+     {
+      "threshold": 0.6310537624616464,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.1025
+      },
+      "random": {
+       "failure_rate": 0.23,
+       "cost": 1.105
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.29333333333333333
+     },
+     {
+      "threshold": 0.692966295320651,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.0925
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.085
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.26999999999999996
+     },
+     {
+      "threshold": 0.74605751344857,
+      "detector": {
+       "failure_rate": 0.3,
+       "cost": 1.0625
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0575
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.19666666666666666
+     },
+     {
+      "threshold": 0.8108786027629846,
+      "detector": {
+       "failure_rate": 0.3,
+       "cost": 1.055
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.0275
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.16999999999999996
+     },
+     {
+      "threshold": 0.8624717757960894,
+      "detector": {
+       "failure_rate": 0.31,
+       "cost": 1.045
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.025
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.13666666666666666
+     },
+     {
+      "threshold": 0.9159463618431957,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.0125
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.0225
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.05999999999999999
+     },
+     {
+      "threshold": 0.9963102595246981,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "t": 128,
+   "fraction_of_steps_to_decide": 0.5,
+   "curves": {
+    "sae": [
+     {
+      "threshold": 4.338561382277408e-08,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 2.35
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 2.35
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.94
+     },
+     {
+      "threshold": 9.893785353646335e-07,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 2.25
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 2.21
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8966666666666666
+     },
+     {
+      "threshold": 7.109962680480859e-06,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 2.11
+      },
+      "random": {
+       "failure_rate": 0.21,
+       "cost": 2.045
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.85
+     },
+     {
+      "threshold": 3.680694939723346e-05,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 2.0
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 2.02
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8133333333333335
+     },
+     {
+      "threshold": 0.00015571500605308377,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.89
+      },
+      "random": {
+       "failure_rate": 0.22,
+       "cost": 1.945
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.77
+     },
+     {
+      "threshold": 0.0005903586703855961,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.74
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.665
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7
+     },
+     {
+      "threshold": 0.0018549989413774598,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.645
+      },
+      "random": {
+       "failure_rate": 0.35,
+       "cost": 1.625
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.63
+     },
+     {
+      "threshold": 0.005428989584189558,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.56
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.595
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.58
+     },
+     {
+      "threshold": 0.017181617231756128,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.51
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.555
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5433333333333333
+     },
+     {
+      "threshold": 0.05252466069548119,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.44
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.415
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4933333333333334
+     },
+     {
+      "threshold": 0.1353114015078577,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.365
+      },
+      "random": {
+       "failure_rate": 0.37,
+       "cost": 1.34
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4333333333333333
+     },
+     {
+      "threshold": 0.31448474191067904,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.3
+      },
+      "random": {
+       "failure_rate": 0.2,
+       "cost": 1.33
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.3766666666666667
+     },
+     {
+      "threshold": 0.5753399429303907,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.245
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.26
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.31666666666666665
+     },
+     {
+      "threshold": 0.8255459609929541,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.195
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.255
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.2766666666666666
+     },
+     {
+      "threshold": 0.9447334100831127,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.135
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.12
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.21666666666666665
+     },
+     {
+      "threshold": 0.9870572283281583,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.12
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.095
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.1733333333333333
+     },
+     {
+      "threshold": 0.998224326741419,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.065
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.125
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.12333333333333334
+     },
+     {
+      "threshold": 0.9998346512779501,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.045
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.05
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.09
+     },
+     {
+      "threshold": 0.9999959577415589,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.015
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.02
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.05
+     },
+     {
+      "threshold": 1.0,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ],
+    "raw": [
+     {
+      "threshold": 0.11743392391193916,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 2.275
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 2.195
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.91
+     },
+     {
+      "threshold": 0.16416796179718748,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 2.205
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 2.18
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.87
+     },
+     {
+      "threshold": 0.20362201343789932,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 2.11
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 2.16
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8366666666666666
+     },
+     {
+      "threshold": 0.24076630600778393,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 2.035
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 2.015
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7933333333333333
+     },
+     {
+      "threshold": 0.278880579972273,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.96
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.835
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7633333333333333
+     },
+     {
+      "threshold": 0.31768176741461673,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.865
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.795
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7166666666666666
+     },
+     {
+      "threshold": 0.35221291256376014,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.745
+      },
+      "random": {
+       "failure_rate": 0.21,
+       "cost": 1.665
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6533333333333333
+     },
+     {
+      "threshold": 0.38665927704652975,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.68
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.69
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5966666666666667
+     },
+     {
+      "threshold": 0.4227250193681492,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.6
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.48
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5433333333333334
+     },
+     {
+      "threshold": 0.4545539974782132,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.545
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.415
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.48333333333333334
+     },
+     {
+      "threshold": 0.49139678372439777,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.505
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.415
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.44000000000000006
+     },
+     {
+      "threshold": 0.5296420265009125,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.435
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.38
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.39666666666666667
+     },
+     {
+      "threshold": 0.5644300834990909,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.38
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.23
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.35666666666666663
+     },
+     {
+      "threshold": 0.6015200266691514,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.24
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.21
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.30333333333333334
+     },
+     {
+      "threshold": 0.6383636959936569,
+      "detector": {
+       "failure_rate": 0.22,
+       "cost": 1.19
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.225
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.24666666666666667
+     },
+     {
+      "threshold": 0.6820141045025615,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.125
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.12
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.18333333333333332
+     },
+     {
+      "threshold": 0.724196947200138,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.105
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.07
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.14666666666666664
+     },
+     {
+      "threshold": 0.7741943048751052,
+      "detector": {
+       "failure_rate": 0.26,
+       "cost": 1.07
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.06
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.10666666666666665
+     },
+     {
+      "threshold": 0.8383994988009957,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.05
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.04
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.06333333333333332
+     },
+     {
+      "threshold": 0.9823828617582997,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ],
+    "plan": [
+     {
+      "threshold": 0.037284997697131894,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 2.35
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 2.35
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.95
+     },
+     {
+      "threshold": 0.06578940320357866,
+      "detector": {
+       "failure_rate": 0.21,
+       "cost": 2.175
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 2.215
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8866666666666667
+     },
+     {
+      "threshold": 0.10036323127797417,
+      "detector": {
+       "failure_rate": 0.19,
+       "cost": 2.08
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.99
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.8500000000000001
+     },
+     {
+      "threshold": 0.13825934230564463,
+      "detector": {
+       "failure_rate": 0.2,
+       "cost": 1.955
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 2.02
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7933333333333336
+     },
+     {
+      "threshold": 0.17652657541754274,
+      "detector": {
+       "failure_rate": 0.23,
+       "cost": 1.88
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.925
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7500000000000001
+     },
+     {
+      "threshold": 0.21491303053896493,
+      "detector": {
+       "failure_rate": 0.24,
+       "cost": 1.775
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.715
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.7000000000000002
+     },
+     {
+      "threshold": 0.2626751777585608,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.64
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.58
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.6366666666666666
+     },
+     {
+      "threshold": 0.3088573091620391,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.575
+      },
+      "random": {
+       "failure_rate": 0.25,
+       "cost": 1.565
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5933333333333333
+     },
+     {
+      "threshold": 0.35863820497616844,
+      "detector": {
+       "failure_rate": 0.25,
+       "cost": 1.465
+      },
+      "random": {
+       "failure_rate": 0.34,
+       "cost": 1.47
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.5333333333333333
+     },
+     {
+      "threshold": 0.41230226806799836,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.415
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.33
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4866666666666667
+     },
+     {
+      "threshold": 0.46809095143351725,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.365
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.38
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.4366666666666667
+     },
+     {
+      "threshold": 0.5209745930508975,
+      "detector": {
+       "failure_rate": 0.29,
+       "cost": 1.3
+      },
+      "random": {
+       "failure_rate": 0.32,
+       "cost": 1.375
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.3933333333333334
+     },
+     {
+      "threshold": 0.5785247661861196,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.215
+      },
+      "random": {
+       "failure_rate": 0.27,
+       "cost": 1.175
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.3366666666666667
+     },
+     {
+      "threshold": 0.6327261228915506,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.2
+      },
+      "random": {
+       "failure_rate": 0.3,
+       "cost": 1.255
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.30999999999999994
+     },
+     {
+      "threshold": 0.6926285229774465,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.155
+      },
+      "random": {
+       "failure_rate": 0.31,
+       "cost": 1.185
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.26666666666666666
+     },
+     {
+      "threshold": 0.75056853359558,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.12
+      },
+      "random": {
+       "failure_rate": 0.26,
+       "cost": 1.105
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.21666666666666665
+     },
+     {
+      "threshold": 0.8126533594317191,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.09
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.07
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.15666666666666665
+     },
+     {
+      "threshold": 0.8705998721943649,
+      "detector": {
+       "failure_rate": 0.27,
+       "cost": 1.085
+      },
+      "random": {
+       "failure_rate": 0.24,
+       "cost": 1.07
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.12333333333333334
+     },
+     {
+      "threshold": 0.9277246054368312,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.05
+      },
+      "random": {
+       "failure_rate": 0.29,
+       "cost": 1.035
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.07
+     },
+     {
+      "threshold": 0.9971367810235192,
+      "detector": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "random": {
+       "failure_rate": 0.28,
+       "cost": 1.0
+      },
+      "final": {
+       "failure_rate": 0.03,
+       "cost": 1.4
+      },
+      "reject_rate": 0.0
+     }
+    ]
+   }
+  }
+ ],
+ "final_by_tries": [
+  {
+   "failure_rate": 0.28,
+   "cost": 1.0,
+   "tries": 1
+  },
+  {
+   "failure_rate": 0.08,
+   "cost": 1.28,
+   "tries": 2
+  },
+  {
+   "failure_rate": 0.04,
+   "cost": 1.36,
+   "tries": 3
+  },
+  {
+   "failure_rate": 0.03,
+   "cost": 1.4,
+   "tries": 4
+  }
+ ]
+}

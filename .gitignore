@@ -1,0 +1,10 @@
+# fetched / built by setup/install.sh and setup/build_env.sh
+diffuser/
+# experiment outputs and logs (results/ holds the published ones)
+runs/
+logs/
+activations*/
+sae_checkpoints/
+wandb/
+__pycache__/
+*.pyc
