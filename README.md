@@ -2,6 +2,8 @@
 
 Sparse autoencoders on a diffusion planner: when does Diffuser decide to walk through a wall?
 
+By Ethan Wong
+
 This repository has the code, trained models and results of an interpretability study of
 [Diffuser](https://github.com/jannerm/diffuser) (Janner et al., 2022) on D4RL's
 `maze2d-large-v1`. We train TopK sparse autoencoders (SAEs) on three blocks of the
