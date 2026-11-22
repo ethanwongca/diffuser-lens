@@ -180,7 +180,8 @@ PYEOF
   summarize)
     python $S/summarize_run.py --run $RUN --dataset $DATASET --heldout_dir "$(acts heldout)" \
         --train_dir "$(acts train)" --overlap_threshold $THR
-    python $S/make_figures.py --dataset $DATASET --run $RUN --overlap_threshold $THR ;;
+    python $S/make_figures.py --dataset $DATASET --run $RUN --overlap_threshold $THR
+    python $S/make_gifs.py --dataset $DATASET --run $RUN --overlap_threshold $THR ;;
   check)  # every study wrote its output (gates the full run behind the smoke run)
     missing=0
     for f in $RUN/summary/summary.md \

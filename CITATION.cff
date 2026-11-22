@@ -5,8 +5,8 @@ authors:
   - family-names: Wong
     given-names: Ethan
 year: 2026
-license: MIT
-repository-code: "https://github.com/<your-github-user>/diffuser-lens"
+date-released: 2026-11-20
+repository-code: "https://github.com/ethanwongca/diffuser-lens"
 references:
   - type: conference-paper
     title: "Planning with Diffusion for Flexible Behavior Synthesis"

@@ -136,6 +136,6 @@ using the candidate plans of a batch in order, up to 4 tries. Policies:
 ## Where the numbers are
 
 `summarize_run.py` turns a run into `summary.md`, `summary.json` and the figures;
-`make_figures.py` draws the example figures. `results/maze2d-large-v1/data/` holds the
+`make_figures.py` and `make_gifs.py` draw the example figures and animations. `results/maze2d-large-v1/data/` holds the
 per-experiment JSONs (`eval/`, `failure_detection/`, `features/`, `patching/`,
 `patch_features/`, `steering*/`, `restart/`, `seeds/`).

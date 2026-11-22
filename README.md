@@ -2,7 +2,7 @@
 
 Sparse autoencoders on a diffusion planner: when does Diffuser decide to walk through a wall?
 
-By Ethan Wong
+By Ethan Wong, November 20, 2026.
 
 This repository has the code, trained models and results of an interpretability study of
 [Diffuser](https://github.com/jannerm/diffuser) (Janner et al., 2022) on D4RL's
@@ -18,8 +18,8 @@ planner's U-Net, using the setup of [sdxl-unbox](https://github.com/surkovv/sdxl
    walls with them?
 
 <p align="center">
-  <img src="results/maze2d-large-v1/example_denoising.png" width="100%"><br>
-  <em>Two plans with the same start (○) and goal (★) and different diffusion noise. The second ends in a wall (red dots).</em>
+  <img src="results/maze2d-large-v1/denoising.gif" width="75%"><br>
+  <em>Two plans with the same start (○) and goal (★) and different diffusion noise, as they are denoised. The second ends in a wall (red dots).</em>
 </p>
 
 ## Summary of results
@@ -73,7 +73,10 @@ goal alone. `ups.1.1` has no SAE.
 
 ### The block update carries the route, set in the first half of denoising
 
-<p align="center"><img src="results/maze2d-large-v1/example_patching.png" width="100%"></p>
+<p align="center"><img src="results/maze2d-large-v1/patching.gif" width="100%"></p>
+
+The failing plan (left) is rerun with the same noise, but for the first half of denoising its mid_block2 update is replaced by the donor's (middle). It now takes the donor's route (right).
+
 <p align="center"><img src="results/maze2d-large-v1/patching.png" width="90%"></p>
 
 The left plot patches one window of 32 steps; most of the effect is around t = 223 to 160.
@@ -177,9 +180,10 @@ Each copied block of code is tagged where it is used:
 | `[NEW]` | written for this project |
 
 `grep -rn '\[ADAPTED\]\|\[NEW\]' src/` lists everything that is not a direct copy.
-This project is MIT licensed ([LICENSE](LICENSE)). The copied code keeps its own MIT
-license and copyright notices, which are reproduced in
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) together with the other projects used.
+No license is granted for this project's own code for now. The code copied from
+diffuser and sdxl-unbox keeps its own MIT license and copyright notices, which are
+reproduced in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) together with the other
+projects used.
 
 ## Citation
 
