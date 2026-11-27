@@ -1,8 +1,6 @@
-# diffuser-lens
+# DiffuserLens: Locating When Diffusion Planners Commit to a Route
 
-Sparse autoencoders on a diffusion planner: when does Diffuser decide to walk through a wall?
-
-By Ethan Wong, November 20, 2026.
+By Ethan Wong
 
 This repository has the code, trained models and results of an interpretability study of
 [Diffuser](https://github.com/jannerm/diffuser) (Janner et al., 2022) on D4RL's
